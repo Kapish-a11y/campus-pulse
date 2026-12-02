@@ -1,0 +1,1501 @@
+location,day_of_week,hour,temperature,weather,exam_week,event,student_count,capacity,crowd_level
+Academic Block,Friday,22,28,Sunny,0,0,8,500,Low
+Sports Complex,Thursday,15,20,Cloudy,0,0,0,250,Low
+Canteen,Thursday,12,18,Cloudy,0,0,156,300,Moderate
+Canteen,Thursday,19,33,Rainy,0,0,99,300,Low
+Gym,Thursday,14,37,Sunny,0,0,0,100,Low
+Sports Complex,Tuesday,11,32,Rainy,0,0,18,250,Low
+Gym,Saturday,8,21,Cloudy,0,0,50,100,Moderate
+Sports Complex,Sunday,9,29,Cloudy,0,1,53,250,Low
+Academic Block,Monday,21,25,Sunny,0,0,0,500,Low
+Academic Block,Thursday,19,30,Sunny,0,0,31,500,Low
+Library,Sunday,16,18,Rainy,1,0,112,200,Moderate
+Sports Complex,Tuesday,14,26,Rainy,1,0,15,250,Low
+Library,Sunday,14,22,Rainy,0,0,0,200,Low
+Gym,Monday,12,40,Rainy,0,0,11,100,Low
+Canteen,Tuesday,19,30,Rainy,0,0,131,300,Moderate
+Sports Complex,Sunday,14,30,Rainy,0,0,0,250,Low
+Gym,Wednesday,13,19,Cloudy,1,0,15,100,Low
+Academic Block,Thursday,21,28,Cloudy,0,0,16,500,Low
+Library,Monday,16,37,Sunny,1,0,81,200,Moderate
+Sports Complex,Monday,10,27,Rainy,0,0,6,250,Low
+Library,Thursday,8,34,Cloudy,1,0,46,200,Low
+Library,Monday,18,34,Cloudy,0,0,99,200,Moderate
+Sports Complex,Monday,8,36,Cloudy,0,0,22,250,Low
+Gym,Monday,22,23,Sunny,0,0,25,100,Low
+Gym,Sunday,8,26,Rainy,0,0,0,100,Low
+Gym,Tuesday,10,36,Rainy,0,0,7,100,Low
+Canteen,Monday,18,35,Rainy,0,0,0,300,Low
+Library,Thursday,19,34,Cloudy,1,1,194,200,High
+Sports Complex,Friday,18,40,Sunny,0,0,102,250,Moderate
+Library,Thursday,18,34,Cloudy,0,0,102,200,Moderate
+Library,Wednesday,16,35,Cloudy,0,0,76,200,Moderate
+Library,Thursday,8,31,Sunny,0,0,53,200,Low
+Gym,Monday,8,33,Rainy,0,0,17,100,Low
+Gym,Wednesday,9,38,Cloudy,0,0,0,100,Low
+Library,Friday,19,33,Rainy,0,0,54,200,Low
+Gym,Thursday,16,22,Sunny,0,1,65,100,Moderate
+Gym,Thursday,8,37,Rainy,0,0,0,100,Low
+Canteen,Monday,17,39,Cloudy,1,0,0,300,Low
+Canteen,Sunday,13,40,Cloudy,0,0,107,300,Moderate
+Library,Wednesday,13,33,Rainy,0,0,21,200,Low
+Gym,Tuesday,16,30,Cloudy,0,0,0,100,Low
+Gym,Sunday,22,19,Cloudy,0,0,0,100,Low
+Gym,Monday,17,39,Cloudy,1,0,5,100,Low
+Sports Complex,Thursday,19,29,Sunny,0,0,118,250,Moderate
+Academic Block,Saturday,22,20,Rainy,0,0,0,500,Low
+Gym,Thursday,17,40,Cloudy,0,1,95,100,High
+Library,Thursday,12,18,Cloudy,1,0,78,200,Moderate
+Library,Friday,12,18,Sunny,0,0,35,200,Low
+Sports Complex,Sunday,10,29,Cloudy,0,0,0,250,Low
+Academic Block,Tuesday,17,33,Sunny,0,0,25,500,Low
+Sports Complex,Sunday,17,27,Cloudy,0,0,98,250,Moderate
+Canteen,Monday,15,22,Sunny,0,0,0,300,Low
+Canteen,Monday,19,37,Cloudy,0,0,139,300,Moderate
+Academic Block,Wednesday,8,18,Cloudy,0,0,19,500,Low
+Academic Block,Sunday,21,19,Sunny,0,0,0,500,Low
+Canteen,Tuesday,17,19,Rainy,0,0,0,300,Low
+Sports Complex,Tuesday,20,28,Sunny,0,0,11,250,Low
+Sports Complex,Monday,15,20,Sunny,0,0,19,250,Low
+Library,Sunday,15,40,Cloudy,0,0,12,200,Low
+Gym,Monday,21,34,Sunny,0,0,27,100,Low
+Sports Complex,Wednesday,10,34,Sunny,1,0,16,250,Low
+Academic Block,Wednesday,17,32,Sunny,0,0,7,500,Low
+Academic Block,Wednesday,12,21,Sunny,0,0,189,500,Moderate
+Canteen,Friday,10,40,Sunny,0,0,0,300,Low
+Academic Block,Monday,17,29,Sunny,0,0,1,500,Low
+Canteen,Wednesday,17,19,Sunny,0,0,14,300,Low
+Sports Complex,Monday,13,37,Sunny,1,1,46,250,Low
+Gym,Friday,19,39,Rainy,0,1,100,100,High
+Gym,Friday,20,35,Cloudy,0,0,61,100,Moderate
+Library,Wednesday,20,34,Sunny,1,0,128,200,Moderate
+Canteen,Thursday,20,30,Sunny,0,0,156,300,Moderate
+Library,Tuesday,22,26,Sunny,0,0,18,200,Low
+Sports Complex,Saturday,13,20,Rainy,0,0,28,250,Low
+Canteen,Thursday,11,25,Cloudy,0,0,0,300,Low
+Sports Complex,Monday,11,39,Rainy,0,0,1,250,Low
+Sports Complex,Friday,21,20,Sunny,1,0,29,250,Low
+Sports Complex,Sunday,16,19,Cloudy,1,1,153,250,Moderate
+Library,Wednesday,12,39,Rainy,1,0,55,200,Low
+Canteen,Monday,10,18,Sunny,0,1,70,300,Low
+Sports Complex,Friday,12,27,Cloudy,0,0,10,250,Low
+Library,Saturday,8,36,Sunny,0,0,36,200,Low
+Academic Block,Sunday,15,24,Cloudy,0,0,180,500,Moderate
+Gym,Wednesday,9,29,Sunny,0,0,5,100,Low
+Sports Complex,Friday,21,19,Rainy,0,0,19,250,Low
+Academic Block,Tuesday,13,35,Cloudy,0,0,195,500,Moderate
+Library,Saturday,8,32,Cloudy,0,1,75,200,Moderate
+Sports Complex,Friday,11,27,Sunny,0,0,17,250,Low
+Sports Complex,Tuesday,20,28,Rainy,0,0,0,250,Low
+Library,Sunday,14,33,Rainy,0,0,1,200,Low
+Library,Wednesday,10,35,Sunny,0,0,21,200,Low
+Sports Complex,Tuesday,19,27,Sunny,0,0,67,250,Low
+Canteen,Monday,21,30,Rainy,0,0,10,300,Low
+Library,Saturday,22,28,Rainy,0,0,18,200,Low
+Canteen,Thursday,14,31,Cloudy,0,0,140,300,Moderate
+Gym,Sunday,10,32,Rainy,0,0,0,100,Low
+Gym,Wednesday,22,40,Sunny,0,0,0,100,Low
+Library,Sunday,13,29,Sunny,1,0,66,200,Low
+Sports Complex,Tuesday,22,21,Rainy,0,0,13,250,Low
+Library,Thursday,10,27,Sunny,0,1,71,200,Moderate
+Gym,Friday,13,22,Sunny,0,0,21,100,Low
+Academic Block,Saturday,18,40,Sunny,0,0,0,500,Low
+Canteen,Thursday,19,28,Rainy,1,0,128,300,Moderate
+Gym,Saturday,16,19,Rainy,0,0,0,100,Low
+Canteen,Saturday,11,36,Sunny,0,0,0,300,Low
+Library,Tuesday,21,23,Sunny,0,1,117,200,Moderate
+Canteen,Tuesday,12,40,Cloudy,1,0,96,300,Low
+Canteen,Thursday,8,22,Sunny,0,0,0,300,Low
+Library,Friday,21,29,Cloudy,0,0,24,200,Low
+Library,Tuesday,19,20,Rainy,1,0,145,200,High
+Academic Block,Saturday,10,38,Sunny,1,0,178,500,Moderate
+Canteen,Saturday,11,30,Cloudy,0,0,0,300,Low
+Gym,Friday,13,18,Rainy,0,0,0,100,Low
+Library,Monday,22,40,Cloudy,0,1,72,200,Moderate
+Gym,Sunday,10,25,Cloudy,0,0,0,100,Low
+Sports Complex,Monday,11,24,Rainy,0,0,0,250,Low
+Library,Saturday,11,39,Cloudy,0,1,58,200,Low
+Library,Saturday,13,30,Rainy,0,0,16,200,Low
+Sports Complex,Friday,22,21,Sunny,0,0,60,250,Low
+Gym,Thursday,11,28,Rainy,0,0,3,100,Low
+Canteen,Saturday,18,29,Cloudy,0,0,11,300,Low
+Library,Monday,22,25,Rainy,1,0,84,200,Moderate
+Canteen,Monday,19,26,Cloudy,0,0,144,300,Moderate
+Library,Saturday,18,40,Sunny,0,1,185,200,High
+Sports Complex,Sunday,16,38,Sunny,0,0,70,250,Low
+Canteen,Monday,10,37,Sunny,1,1,28,300,Low
+Gym,Monday,18,29,Rainy,0,0,0,100,Low
+Academic Block,Saturday,12,18,Sunny,0,0,161,500,Low
+Library,Sunday,8,37,Sunny,0,0,0,200,Low
+Academic Block,Sunday,20,25,Sunny,0,0,0,500,Low
+Gym,Saturday,21,34,Sunny,0,0,0,100,Low
+Gym,Tuesday,8,31,Rainy,0,0,0,100,Low
+Gym,Sunday,11,18,Sunny,0,0,0,100,Low
+Canteen,Tuesday,10,31,Cloudy,0,0,19,300,Low
+Sports Complex,Monday,16,40,Rainy,0,0,74,250,Low
+Sports Complex,Saturday,16,32,Sunny,0,0,87,250,Low
+Gym,Thursday,11,22,Cloudy,0,0,5,100,Low
+Canteen,Sunday,17,24,Sunny,0,0,0,300,Low
+Academic Block,Tuesday,9,18,Rainy,0,0,154,500,Low
+Canteen,Wednesday,14,40,Sunny,0,0,148,300,Moderate
+Gym,Thursday,17,39,Sunny,1,0,37,100,Moderate
+Library,Tuesday,10,34,Cloudy,0,0,12,200,Low
+Gym,Saturday,11,30,Cloudy,0,0,0,100,Low
+Canteen,Friday,17,21,Sunny,0,0,30,300,Low
+Sports Complex,Tuesday,13,38,Rainy,1,1,59,250,Low
+Canteen,Thursday,20,38,Rainy,0,0,148,300,Moderate
+Canteen,Thursday,13,28,Sunny,0,0,130,300,Moderate
+Canteen,Friday,12,28,Rainy,0,0,141,300,Moderate
+Canteen,Sunday,22,39,Cloudy,0,0,0,300,Low
+Academic Block,Sunday,11,36,Rainy,1,0,120,500,Low
+Library,Monday,15,34,Sunny,0,0,85,200,Moderate
+Canteen,Monday,14,20,Rainy,0,0,123,300,Moderate
+Gym,Wednesday,8,34,Cloudy,0,0,0,100,Low
+Academic Block,Saturday,15,36,Rainy,1,0,171,500,Low
+Library,Tuesday,16,29,Rainy,0,0,99,200,Moderate
+Canteen,Sunday,17,33,Rainy,1,0,0,300,Low
+Sports Complex,Sunday,16,36,Cloudy,0,0,54,250,Low
+Academic Block,Sunday,10,35,Rainy,1,0,111,500,Low
+Academic Block,Friday,9,20,Sunny,0,0,200,500,Moderate
+Academic Block,Sunday,22,34,Sunny,0,0,0,500,Low
+Academic Block,Saturday,9,40,Rainy,1,0,169,500,Low
+Sports Complex,Friday,9,20,Rainy,1,0,0,250,Low
+Sports Complex,Thursday,16,33,Rainy,0,0,128,250,Moderate
+Academic Block,Friday,8,34,Rainy,0,0,9,500,Low
+Sports Complex,Monday,8,38,Cloudy,0,0,14,250,Low
+Library,Thursday,19,22,Sunny,0,0,116,200,Moderate
+Canteen,Monday,14,37,Rainy,0,0,124,300,Moderate
+Sports Complex,Wednesday,20,31,Cloudy,0,0,19,250,Low
+Library,Monday,10,37,Cloudy,0,0,40,200,Low
+Gym,Tuesday,9,34,Rainy,1,0,4,100,Low
+Library,Thursday,21,22,Cloudy,0,0,9,200,Low
+Gym,Thursday,20,26,Rainy,1,1,100,100,High
+Sports Complex,Wednesday,18,19,Rainy,0,0,121,250,Moderate
+Canteen,Tuesday,13,22,Sunny,1,1,218,300,High
+Gym,Tuesday,15,30,Sunny,0,0,10,100,Low
+Academic Block,Monday,18,33,Sunny,0,0,0,500,Low
+Sports Complex,Wednesday,20,36,Rainy,1,0,1,250,Low
+Gym,Friday,21,24,Rainy,0,0,0,100,Low
+Canteen,Friday,21,34,Sunny,0,0,27,300,Low
+Academic Block,Friday,10,33,Cloudy,0,0,213,500,Moderate
+Academic Block,Thursday,22,22,Sunny,0,0,5,500,Low
+Academic Block,Tuesday,11,34,Cloudy,0,0,178,500,Moderate
+Gym,Wednesday,11,29,Rainy,0,0,38,100,Moderate
+Gym,Wednesday,17,40,Cloudy,0,0,46,100,Moderate
+Sports Complex,Friday,18,37,Cloudy,0,0,123,250,Moderate
+Gym,Wednesday,10,34,Cloudy,0,0,7,100,Low
+Gym,Thursday,13,36,Sunny,0,0,12,100,Low
+Canteen,Thursday,13,32,Cloudy,0,0,114,300,Moderate
+Academic Block,Wednesday,15,31,Sunny,1,0,218,500,Moderate
+Gym,Saturday,9,37,Rainy,0,0,0,100,Low
+Library,Saturday,21,24,Sunny,0,0,34,200,Low
+Library,Saturday,16,39,Cloudy,0,0,80,200,Moderate
+Library,Friday,9,35,Cloudy,1,0,84,200,Moderate
+Gym,Friday,16,18,Cloudy,1,0,0,100,Low
+Academic Block,Monday,21,32,Cloudy,0,0,18,500,Low
+Canteen,Tuesday,19,18,Cloudy,0,1,172,300,Moderate
+Canteen,Saturday,17,35,Rainy,0,0,0,300,Low
+Library,Wednesday,20,20,Rainy,0,1,151,200,High
+Canteen,Thursday,15,25,Cloudy,0,0,0,300,Low
+Gym,Sunday,14,28,Cloudy,1,0,0,100,Low
+Canteen,Saturday,18,35,Cloudy,0,0,38,300,Low
+Library,Friday,10,36,Rainy,0,0,16,200,Low
+Gym,Thursday,9,23,Cloudy,0,0,30,100,Low
+Library,Wednesday,10,27,Rainy,0,0,51,200,Low
+Canteen,Friday,15,37,Sunny,0,0,0,300,Low
+Academic Block,Thursday,15,35,Sunny,0,0,188,500,Moderate
+Academic Block,Tuesday,22,19,Cloudy,0,1,62,500,Low
+Canteen,Saturday,20,29,Rainy,0,0,102,300,Low
+Academic Block,Saturday,14,27,Cloudy,1,0,182,500,Moderate
+Sports Complex,Saturday,20,26,Cloudy,0,0,25,250,Low
+Academic Block,Tuesday,14,23,Sunny,0,1,286,500,Moderate
+Canteen,Wednesday,12,22,Rainy,0,0,101,300,Low
+Gym,Tuesday,10,39,Cloudy,0,0,0,100,Low
+Academic Block,Saturday,16,18,Sunny,0,0,158,500,Low
+Academic Block,Thursday,16,28,Sunny,0,0,200,500,Moderate
+Library,Monday,15,29,Rainy,1,0,68,200,Low
+Canteen,Monday,22,22,Cloudy,0,0,0,300,Low
+Sports Complex,Friday,18,22,Sunny,0,0,112,250,Moderate
+Library,Sunday,22,32,Rainy,0,0,0,200,Low
+Academic Block,Sunday,21,30,Cloudy,0,0,0,500,Low
+Sports Complex,Sunday,13,32,Cloudy,0,1,68,250,Low
+Gym,Tuesday,21,35,Cloudy,0,1,61,100,Moderate
+Library,Saturday,11,18,Sunny,0,0,26,200,Low
+Sports Complex,Friday,16,19,Cloudy,0,0,103,250,Moderate
+Library,Wednesday,11,19,Sunny,0,1,104,200,Moderate
+Gym,Saturday,9,35,Sunny,0,0,0,100,Low
+Library,Friday,22,18,Cloudy,0,0,42,200,Low
+Academic Block,Friday,16,18,Sunny,0,0,190,500,Moderate
+Canteen,Tuesday,21,26,Rainy,0,1,55,300,Low
+Canteen,Saturday,19,38,Sunny,0,0,143,300,Moderate
+Academic Block,Thursday,22,28,Rainy,1,0,0,500,Low
+Gym,Wednesday,20,38,Rainy,0,1,71,100,High
+Academic Block,Friday,20,39,Rainy,0,0,20,500,Low
+Sports Complex,Thursday,21,32,Rainy,0,0,0,250,Low
+Sports Complex,Thursday,17,28,Rainy,0,0,131,250,Moderate
+Sports Complex,Sunday,14,34,Cloudy,0,1,13,250,Low
+Library,Thursday,15,30,Cloudy,0,0,36,200,Low
+Sports Complex,Saturday,19,26,Cloudy,0,0,117,250,Moderate
+Library,Tuesday,18,22,Cloudy,0,1,153,200,High
+Canteen,Monday,9,36,Cloudy,0,0,10,300,Low
+Canteen,Monday,14,38,Sunny,0,0,115,300,Moderate
+Gym,Thursday,14,28,Cloudy,0,0,23,100,Low
+Canteen,Wednesday,17,39,Sunny,0,0,0,300,Low
+Academic Block,Saturday,10,21,Cloudy,0,1,220,500,Moderate
+Sports Complex,Monday,11,20,Sunny,0,0,27,250,Low
+Library,Sunday,11,30,Sunny,1,0,48,200,Low
+Canteen,Wednesday,13,29,Sunny,0,0,127,300,Moderate
+Canteen,Sunday,19,19,Cloudy,0,0,85,300,Low
+Academic Block,Tuesday,11,22,Sunny,0,0,188,500,Moderate
+Canteen,Saturday,21,40,Sunny,0,1,0,300,Low
+Academic Block,Wednesday,15,39,Sunny,0,0,170,500,Low
+Library,Monday,21,38,Cloudy,0,0,35,200,Low
+Academic Block,Saturday,11,19,Sunny,0,0,195,500,Moderate
+Canteen,Friday,9,26,Sunny,0,0,36,300,Low
+Canteen,Thursday,9,40,Cloudy,1,0,0,300,Low
+Academic Block,Friday,11,27,Rainy,0,0,209,500,Moderate
+Canteen,Saturday,21,23,Rainy,0,0,6,300,Low
+Library,Sunday,12,20,Cloudy,0,0,1,200,Low
+Canteen,Monday,9,39,Sunny,1,0,10,300,Low
+Sports Complex,Thursday,10,20,Sunny,1,0,8,250,Low
+Academic Block,Monday,22,21,Sunny,0,1,48,500,Low
+Academic Block,Friday,22,31,Cloudy,0,1,36,500,Low
+Gym,Friday,10,19,Cloudy,0,0,35,100,Moderate
+Canteen,Friday,22,32,Sunny,0,0,0,300,Low
+Academic Block,Monday,11,21,Rainy,0,0,168,500,Low
+Academic Block,Thursday,20,37,Cloudy,0,0,0,500,Low
+Sports Complex,Wednesday,14,39,Cloudy,0,0,19,250,Low
+Sports Complex,Saturday,14,19,Cloudy,0,0,12,250,Low
+Canteen,Sunday,12,18,Sunny,0,0,84,300,Low
+Sports Complex,Friday,9,22,Sunny,0,0,26,250,Low
+Sports Complex,Thursday,14,38,Cloudy,0,1,33,250,Low
+Academic Block,Tuesday,15,20,Sunny,0,1,259,500,Moderate
+Library,Monday,8,26,Sunny,0,0,37,200,Low
+Sports Complex,Monday,17,35,Cloudy,0,0,109,250,Moderate
+Gym,Saturday,15,34,Rainy,1,0,11,100,Low
+Sports Complex,Wednesday,12,29,Sunny,0,0,31,250,Low
+Gym,Monday,12,37,Sunny,0,0,11,100,Low
+Academic Block,Wednesday,11,32,Rainy,0,0,203,500,Moderate
+Canteen,Saturday,22,33,Sunny,0,0,9,300,Low
+Library,Monday,9,32,Cloudy,0,0,35,200,Low
+Library,Tuesday,14,35,Cloudy,0,0,37,200,Low
+Canteen,Saturday,20,38,Rainy,0,0,109,300,Moderate
+Library,Monday,15,31,Cloudy,0,1,81,200,Moderate
+Academic Block,Friday,19,36,Cloudy,0,1,35,500,Low
+Library,Thursday,16,32,Cloudy,0,0,122,200,Moderate
+Academic Block,Wednesday,13,39,Rainy,0,0,159,500,Low
+Sports Complex,Sunday,11,35,Rainy,0,0,0,250,Low
+Academic Block,Friday,13,28,Sunny,0,0,201,500,Moderate
+Sports Complex,Saturday,14,29,Rainy,1,0,0,250,Low
+Canteen,Tuesday,15,18,Sunny,1,0,14,300,Low
+Canteen,Wednesday,16,27,Sunny,0,0,6,300,Low
+Gym,Tuesday,16,33,Sunny,0,0,14,100,Low
+Academic Block,Monday,21,31,Sunny,1,0,14,500,Low
+Gym,Wednesday,22,40,Cloudy,1,1,43,100,Moderate
+Academic Block,Tuesday,15,39,Rainy,0,0,128,500,Low
+Sports Complex,Tuesday,13,31,Sunny,0,0,10,250,Low
+Gym,Friday,17,40,Cloudy,0,0,66,100,Moderate
+Gym,Sunday,19,36,Sunny,0,0,26,100,Low
+Canteen,Saturday,12,21,Rainy,0,0,131,300,Moderate
+Library,Sunday,8,35,Rainy,0,0,0,200,Low
+Library,Saturday,11,37,Rainy,0,0,16,200,Low
+Academic Block,Wednesday,14,26,Cloudy,0,0,161,500,Low
+Sports Complex,Wednesday,8,39,Sunny,0,1,36,250,Low
+Gym,Friday,10,27,Rainy,0,1,52,100,Moderate
+Library,Friday,17,22,Cloudy,0,0,108,200,Moderate
+Canteen,Wednesday,8,21,Cloudy,0,0,4,300,Low
+Academic Block,Monday,11,38,Cloudy,0,0,160,500,Low
+Academic Block,Sunday,10,40,Cloudy,0,0,133,500,Low
+Sports Complex,Saturday,19,26,Sunny,1,0,126,250,Moderate
+Canteen,Tuesday,18,38,Cloudy,0,0,4,300,Low
+Sports Complex,Tuesday,17,29,Cloudy,0,1,171,250,Moderate
+Canteen,Friday,10,40,Cloudy,0,0,6,300,Low
+Academic Block,Monday,20,26,Sunny,0,0,7,500,Low
+Canteen,Monday,14,39,Rainy,0,1,170,300,Moderate
+Gym,Monday,14,39,Sunny,0,0,0,100,Low
+Canteen,Monday,17,38,Sunny,1,0,0,300,Low
+Gym,Friday,14,39,Rainy,0,0,30,100,Low
+Canteen,Wednesday,10,34,Rainy,1,0,15,300,Low
+Sports Complex,Sunday,13,37,Cloudy,0,0,0,250,Low
+Canteen,Thursday,17,34,Rainy,0,0,0,300,Low
+Canteen,Thursday,10,23,Rainy,0,0,0,300,Low
+Canteen,Wednesday,10,22,Rainy,0,0,0,300,Low
+Library,Thursday,12,38,Rainy,0,0,5,200,Low
+Canteen,Tuesday,19,37,Cloudy,0,0,123,300,Moderate
+Sports Complex,Thursday,18,22,Cloudy,0,0,101,250,Moderate
+Library,Thursday,18,31,Rainy,1,0,113,200,Moderate
+Canteen,Sunday,18,40,Rainy,0,0,0,300,Low
+Academic Block,Monday,11,19,Cloudy,0,0,196,500,Moderate
+Academic Block,Saturday,9,23,Rainy,0,1,219,500,Moderate
+Canteen,Sunday,19,29,Sunny,0,0,90,300,Low
+Canteen,Friday,19,18,Sunny,0,1,219,300,High
+Gym,Sunday,9,28,Sunny,0,0,0,100,Low
+Gym,Wednesday,8,37,Sunny,0,0,12,100,Low
+Academic Block,Sunday,14,23,Sunny,0,1,227,500,Moderate
+Sports Complex,Wednesday,16,38,Sunny,0,1,152,250,Moderate
+Academic Block,Monday,14,26,Rainy,0,1,257,500,Moderate
+Gym,Sunday,18,19,Cloudy,0,1,81,100,High
+Gym,Wednesday,21,31,Rainy,0,0,6,100,Low
+Library,Wednesday,21,36,Rainy,0,0,23,200,Low
+Academic Block,Friday,14,31,Rainy,0,0,223,500,Moderate
+Academic Block,Saturday,15,23,Sunny,0,0,185,500,Moderate
+Library,Monday,15,37,Sunny,1,0,89,200,Moderate
+Library,Thursday,18,21,Cloudy,0,0,82,200,Moderate
+Library,Sunday,22,40,Sunny,1,0,2,200,Low
+Canteen,Friday,22,38,Sunny,0,0,0,300,Low
+Academic Block,Monday,12,26,Sunny,0,1,227,500,Moderate
+Gym,Tuesday,11,39,Sunny,0,0,0,100,Low
+Sports Complex,Wednesday,11,40,Rainy,0,0,0,250,Low
+Gym,Sunday,16,18,Rainy,0,1,1,100,Low
+Canteen,Monday,20,29,Cloudy,0,0,135,300,Moderate
+Gym,Friday,11,34,Sunny,0,1,28,100,Low
+Library,Saturday,15,28,Sunny,0,0,34,200,Low
+Gym,Saturday,21,26,Sunny,1,0,49,100,Moderate
+Library,Friday,10,24,Rainy,1,0,67,200,Low
+Library,Thursday,10,29,Sunny,0,0,26,200,Low
+Library,Friday,17,24,Cloudy,0,1,152,200,High
+Academic Block,Saturday,8,21,Cloudy,0,0,6,500,Low
+Academic Block,Monday,8,29,Cloudy,0,0,45,500,Low
+Canteen,Tuesday,10,28,Sunny,0,0,0,300,Low
+Library,Monday,14,20,Cloudy,0,1,101,200,Moderate
+Canteen,Monday,16,29,Rainy,0,0,0,300,Low
+Canteen,Friday,12,34,Rainy,0,0,149,300,Moderate
+Gym,Tuesday,11,20,Sunny,0,0,18,100,Low
+Canteen,Saturday,19,29,Cloudy,0,0,154,300,Moderate
+Gym,Tuesday,18,39,Sunny,0,0,54,100,Moderate
+Academic Block,Friday,14,21,Sunny,1,0,216,500,Moderate
+Gym,Sunday,22,28,Sunny,0,0,0,100,Low
+Canteen,Thursday,15,29,Cloudy,0,0,9,300,Low
+Gym,Wednesday,18,30,Cloudy,0,0,32,100,Low
+Gym,Tuesday,10,35,Cloudy,0,0,21,100,Low
+Sports Complex,Friday,17,22,Rainy,1,0,94,250,Moderate
+Academic Block,Monday,8,30,Rainy,1,0,0,500,Low
+Academic Block,Friday,12,26,Sunny,0,0,167,500,Low
+Sports Complex,Wednesday,14,36,Rainy,0,0,0,250,Low
+Academic Block,Wednesday,14,21,Rainy,0,0,162,500,Low
+Sports Complex,Wednesday,20,32,Cloudy,0,0,32,250,Low
+Canteen,Wednesday,12,24,Sunny,0,1,239,300,High
+Sports Complex,Thursday,13,36,Rainy,1,1,55,250,Low
+Academic Block,Saturday,12,39,Rainy,0,0,190,500,Moderate
+Academic Block,Monday,21,29,Cloudy,0,0,9,500,Low
+Canteen,Thursday,13,28,Sunny,0,0,147,300,Moderate
+Gym,Wednesday,16,36,Cloudy,0,1,16,100,Low
+Academic Block,Sunday,20,20,Rainy,0,1,0,500,Low
+Library,Monday,8,18,Rainy,0,0,44,200,Low
+Canteen,Saturday,20,39,Rainy,1,0,87,300,Low
+Sports Complex,Thursday,9,26,Rainy,0,1,79,250,Low
+Gym,Monday,11,22,Sunny,0,0,20,100,Low
+Sports Complex,Thursday,16,18,Rainy,0,0,83,250,Low
+Academic Block,Saturday,22,23,Rainy,0,0,0,500,Low
+Academic Block,Friday,20,19,Sunny,1,0,0,500,Low
+Canteen,Tuesday,19,33,Cloudy,0,0,135,300,Moderate
+Sports Complex,Sunday,22,19,Rainy,0,0,0,250,Low
+Sports Complex,Sunday,12,24,Sunny,0,0,0,250,Low
+Sports Complex,Friday,10,38,Rainy,0,0,0,250,Low
+Canteen,Tuesday,11,25,Cloudy,0,0,30,300,Low
+Canteen,Thursday,21,37,Sunny,1,0,0,300,Low
+Canteen,Thursday,14,31,Cloudy,0,0,141,300,Moderate
+Gym,Monday,19,34,Rainy,0,0,59,100,Moderate
+Library,Sunday,15,35,Sunny,0,1,78,200,Moderate
+Sports Complex,Thursday,18,18,Rainy,0,0,120,250,Moderate
+Gym,Friday,10,34,Cloudy,0,1,56,100,Moderate
+Sports Complex,Monday,17,40,Cloudy,0,1,169,250,Moderate
+Sports Complex,Friday,18,30,Sunny,1,0,128,250,Moderate
+Library,Thursday,22,26,Sunny,0,0,0,200,Low
+Library,Wednesday,22,33,Cloudy,0,0,39,200,Low
+Library,Thursday,14,26,Sunny,0,0,32,200,Low
+Library,Saturday,18,39,Cloudy,0,0,84,200,Moderate
+Sports Complex,Friday,9,26,Rainy,0,0,0,250,Low
+Library,Thursday,12,28,Rainy,0,0,69,200,Low
+Canteen,Friday,19,32,Sunny,0,0,143,300,Moderate
+Gym,Monday,10,32,Cloudy,0,0,11,100,Low
+Sports Complex,Wednesday,16,21,Cloudy,0,0,131,250,Moderate
+Library,Thursday,17,29,Rainy,0,0,75,200,Moderate
+Library,Tuesday,12,23,Rainy,0,0,32,200,Low
+Academic Block,Monday,21,29,Rainy,0,0,30,500,Low
+Academic Block,Sunday,10,26,Rainy,1,0,121,500,Low
+Gym,Thursday,15,20,Sunny,0,0,0,100,Low
+Academic Block,Friday,22,40,Cloudy,0,1,63,500,Low
+Academic Block,Tuesday,18,32,Cloudy,0,0,0,500,Low
+Academic Block,Sunday,17,27,Rainy,0,0,0,500,Low
+Academic Block,Wednesday,18,18,Sunny,1,0,32,500,Low
+Academic Block,Monday,22,26,Cloudy,0,0,0,500,Low
+Canteen,Saturday,18,19,Rainy,0,1,41,300,Low
+Sports Complex,Saturday,13,39,Cloudy,0,0,0,250,Low
+Sports Complex,Thursday,20,28,Sunny,0,1,68,250,Low
+Canteen,Wednesday,22,29,Cloudy,0,0,0,300,Low
+Gym,Tuesday,21,29,Rainy,0,1,59,100,Moderate
+Canteen,Tuesday,13,21,Rainy,0,0,113,300,Moderate
+Canteen,Tuesday,14,25,Sunny,1,0,171,300,Moderate
+Academic Block,Sunday,21,18,Rainy,0,0,0,500,Low
+Academic Block,Monday,12,27,Sunny,0,0,197,500,Moderate
+Gym,Friday,15,27,Cloudy,0,0,0,100,Low
+Sports Complex,Wednesday,19,30,Sunny,0,0,93,250,Moderate
+Gym,Tuesday,10,18,Sunny,0,0,38,100,Moderate
+Gym,Wednesday,8,24,Rainy,0,0,0,100,Low
+Sports Complex,Thursday,20,37,Sunny,0,0,0,250,Low
+Sports Complex,Thursday,11,40,Cloudy,1,0,0,250,Low
+Sports Complex,Tuesday,8,34,Cloudy,1,0,12,250,Low
+Gym,Wednesday,12,20,Cloudy,1,0,21,100,Low
+Canteen,Friday,12,31,Rainy,0,0,138,300,Moderate
+Library,Wednesday,14,31,Cloudy,0,0,13,200,Low
+Gym,Friday,8,20,Rainy,1,0,24,100,Low
+Canteen,Thursday,10,19,Sunny,0,0,0,300,Low
+Academic Block,Sunday,20,22,Rainy,0,0,0,500,Low
+Canteen,Sunday,14,23,Sunny,0,0,100,300,Low
+Gym,Saturday,22,21,Cloudy,0,0,24,100,Low
+Canteen,Tuesday,21,22,Sunny,0,0,0,300,Low
+Library,Saturday,18,32,Cloudy,0,0,90,200,Moderate
+Library,Wednesday,14,27,Cloudy,0,0,71,200,Moderate
+Library,Monday,18,27,Cloudy,0,0,121,200,Moderate
+Sports Complex,Friday,13,34,Sunny,0,0,0,250,Low
+Library,Monday,22,19,Rainy,0,0,34,200,Low
+Sports Complex,Saturday,16,34,Cloudy,1,0,104,250,Moderate
+Sports Complex,Saturday,13,37,Sunny,1,0,0,250,Low
+Library,Monday,10,32,Cloudy,0,0,73,200,Moderate
+Gym,Saturday,17,18,Cloudy,1,0,41,100,Moderate
+Library,Monday,8,25,Rainy,0,0,88,200,Moderate
+Sports Complex,Saturday,10,36,Rainy,1,0,0,250,Low
+Canteen,Saturday,10,22,Rainy,0,1,74,300,Low
+Canteen,Sunday,10,36,Cloudy,0,0,0,300,Low
+Academic Block,Monday,13,18,Sunny,0,0,181,500,Moderate
+Gym,Monday,21,35,Sunny,0,0,6,100,Low
+Academic Block,Monday,20,37,Cloudy,0,0,0,500,Low
+Gym,Saturday,20,37,Sunny,0,1,98,100,High
+Canteen,Saturday,17,22,Cloudy,0,0,0,300,Low
+Academic Block,Monday,8,34,Rainy,0,0,0,500,Low
+Academic Block,Tuesday,13,39,Cloudy,0,0,177,500,Moderate
+Sports Complex,Sunday,13,37,Rainy,0,0,0,250,Low
+Canteen,Saturday,12,19,Cloudy,1,0,123,300,Moderate
+Canteen,Monday,8,33,Cloudy,0,0,30,300,Low
+Library,Wednesday,17,27,Sunny,1,0,150,200,High
+Sports Complex,Wednesday,15,39,Cloudy,0,0,0,250,Low
+Library,Monday,11,36,Sunny,0,0,60,200,Low
+Canteen,Saturday,13,34,Cloudy,0,0,129,300,Moderate
+Library,Thursday,22,32,Sunny,0,0,32,200,Low
+Gym,Thursday,8,28,Sunny,0,0,21,100,Low
+Sports Complex,Sunday,22,37,Rainy,0,0,0,250,Low
+Sports Complex,Wednesday,9,25,Rainy,0,0,32,250,Low
+Canteen,Saturday,14,27,Cloudy,1,0,144,300,Moderate
+Gym,Sunday,20,31,Rainy,0,0,8,100,Low
+Gym,Saturday,17,34,Sunny,0,0,74,100,High
+Library,Thursday,19,18,Cloudy,1,0,136,200,Moderate
+Canteen,Wednesday,18,23,Cloudy,0,0,37,300,Low
+Gym,Friday,22,35,Cloudy,0,0,0,100,Low
+Sports Complex,Wednesday,13,21,Rainy,0,0,8,250,Low
+Canteen,Monday,8,23,Cloudy,0,0,27,300,Low
+Academic Block,Wednesday,10,21,Sunny,0,1,269,500,Moderate
+Gym,Tuesday,14,38,Sunny,0,0,0,100,Low
+Sports Complex,Thursday,21,27,Sunny,0,1,90,250,Moderate
+Library,Monday,12,26,Cloudy,0,0,47,200,Low
+Canteen,Sunday,8,29,Rainy,0,0,0,300,Low
+Library,Friday,22,22,Rainy,0,0,21,200,Low
+Library,Sunday,15,38,Cloudy,0,0,0,200,Low
+Library,Saturday,8,28,Cloudy,1,0,92,200,Moderate
+Canteen,Monday,17,28,Cloudy,0,0,46,300,Low
+Gym,Saturday,22,25,Rainy,0,0,11,100,Low
+Canteen,Sunday,17,18,Sunny,0,0,0,300,Low
+Library,Tuesday,20,33,Rainy,0,0,83,200,Moderate
+Canteen,Monday,14,30,Sunny,0,0,124,300,Moderate
+Canteen,Monday,14,38,Sunny,0,0,129,300,Moderate
+Sports Complex,Friday,18,33,Sunny,0,0,94,250,Moderate
+Library,Friday,16,39,Sunny,0,0,85,200,Moderate
+Gym,Wednesday,9,26,Sunny,0,0,38,100,Moderate
+Library,Tuesday,10,33,Cloudy,0,1,116,200,Moderate
+Academic Block,Sunday,19,37,Sunny,1,0,0,500,Low
+Sports Complex,Friday,13,32,Sunny,0,0,0,250,Low
+Gym,Sunday,21,21,Rainy,0,0,0,100,Low
+Gym,Wednesday,21,28,Cloudy,0,0,15,100,Low
+Library,Thursday,15,26,Cloudy,0,0,70,200,Moderate
+Canteen,Thursday,8,20,Sunny,0,0,41,300,Low
+Academic Block,Saturday,20,34,Rainy,0,0,0,500,Low
+Canteen,Thursday,17,22,Sunny,0,0,46,300,Low
+Gym,Monday,15,30,Rainy,1,1,55,100,Moderate
+Canteen,Thursday,18,32,Sunny,0,0,0,300,Low
+Library,Saturday,13,32,Rainy,1,0,18,200,Low
+Library,Saturday,20,38,Cloudy,0,0,87,200,Moderate
+Academic Block,Tuesday,12,37,Sunny,0,0,190,500,Moderate
+Sports Complex,Friday,10,32,Sunny,0,1,62,250,Low
+Gym,Sunday,20,24,Sunny,1,0,43,100,Moderate
+Gym,Monday,13,23,Rainy,1,0,15,100,Low
+Canteen,Wednesday,20,20,Rainy,0,0,142,300,Moderate
+Library,Wednesday,11,28,Rainy,1,0,54,200,Low
+Gym,Tuesday,10,20,Sunny,1,0,32,100,Low
+Library,Thursday,20,36,Rainy,0,0,113,200,Moderate
+Gym,Saturday,9,40,Sunny,0,0,22,100,Low
+Sports Complex,Thursday,9,21,Cloudy,1,0,0,250,Low
+Gym,Friday,9,40,Cloudy,0,1,62,100,Moderate
+Sports Complex,Thursday,12,40,Sunny,0,1,61,250,Low
+Library,Sunday,11,18,Rainy,0,0,0,200,Low
+Canteen,Sunday,8,31,Cloudy,0,0,0,300,Low
+Academic Block,Saturday,13,20,Cloudy,0,0,133,500,Low
+Sports Complex,Monday,13,19,Cloudy,0,0,0,250,Low
+Sports Complex,Tuesday,21,34,Rainy,1,0,0,250,Low
+Sports Complex,Wednesday,22,33,Rainy,0,0,5,250,Low
+Sports Complex,Saturday,21,37,Rainy,0,0,0,250,Low
+Library,Tuesday,21,36,Cloudy,0,0,16,200,Low
+Academic Block,Tuesday,13,27,Rainy,0,1,225,500,Moderate
+Library,Thursday,15,40,Rainy,0,0,10,200,Low
+Academic Block,Monday,11,30,Sunny,0,1,242,500,Moderate
+Canteen,Saturday,22,40,Cloudy,0,0,12,300,Low
+Sports Complex,Saturday,17,25,Cloudy,0,0,100,250,Moderate
+Academic Block,Saturday,14,34,Sunny,0,0,151,500,Low
+Sports Complex,Monday,9,36,Sunny,1,0,0,250,Low
+Sports Complex,Monday,16,25,Cloudy,0,0,108,250,Moderate
+Academic Block,Saturday,10,24,Sunny,1,0,209,500,Moderate
+Academic Block,Wednesday,16,25,Sunny,1,0,224,500,Moderate
+Academic Block,Tuesday,21,39,Rainy,1,0,0,500,Low
+Gym,Saturday,22,23,Sunny,0,0,3,100,Low
+Sports Complex,Saturday,15,40,Cloudy,0,0,0,250,Low
+Gym,Tuesday,10,29,Sunny,0,0,59,100,Moderate
+Academic Block,Friday,20,27,Cloudy,0,0,55,500,Low
+Library,Saturday,11,18,Sunny,0,0,41,200,Low
+Sports Complex,Sunday,21,25,Rainy,0,1,19,250,Low
+Sports Complex,Monday,19,33,Rainy,0,0,89,250,Moderate
+Canteen,Friday,18,38,Cloudy,0,0,27,300,Low
+Gym,Thursday,22,26,Cloudy,0,0,0,100,Low
+Library,Thursday,16,39,Rainy,0,0,96,200,Moderate
+Canteen,Monday,22,29,Sunny,0,1,87,300,Low
+Canteen,Saturday,10,28,Rainy,0,0,16,300,Low
+Canteen,Friday,12,38,Rainy,1,0,142,300,Moderate
+Gym,Saturday,15,26,Sunny,0,0,0,100,Low
+Library,Friday,10,19,Rainy,0,0,63,200,Low
+Academic Block,Tuesday,13,40,Sunny,1,0,201,500,Moderate
+Canteen,Monday,18,21,Cloudy,0,0,0,300,Low
+Academic Block,Saturday,10,20,Cloudy,0,0,186,500,Moderate
+Library,Tuesday,9,33,Sunny,1,0,97,200,Moderate
+Academic Block,Wednesday,16,32,Rainy,0,1,236,500,Moderate
+Library,Sunday,9,20,Cloudy,0,0,5,200,Low
+Canteen,Wednesday,10,22,Rainy,0,0,14,300,Low
+Gym,Thursday,16,38,Cloudy,0,1,85,100,High
+Academic Block,Sunday,14,33,Sunny,0,0,135,500,Low
+Gym,Tuesday,12,37,Sunny,1,0,0,100,Low
+Sports Complex,Sunday,17,31,Rainy,0,0,59,250,Low
+Library,Tuesday,12,23,Sunny,0,0,40,200,Low
+Sports Complex,Thursday,10,39,Rainy,0,0,0,250,Low
+Canteen,Monday,11,34,Rainy,0,0,0,300,Low
+Sports Complex,Friday,16,33,Cloudy,0,0,105,250,Moderate
+Gym,Thursday,19,29,Rainy,0,0,51,100,Moderate
+Academic Block,Tuesday,21,26,Rainy,1,0,0,500,Low
+Canteen,Sunday,22,37,Sunny,0,0,0,300,Low
+Library,Monday,22,27,Cloudy,1,0,58,200,Low
+Gym,Friday,15,32,Sunny,0,0,8,100,Low
+Sports Complex,Saturday,10,31,Cloudy,0,0,0,250,Low
+Sports Complex,Wednesday,20,34,Rainy,0,1,66,250,Low
+Canteen,Sunday,12,37,Cloudy,0,0,129,300,Moderate
+Canteen,Thursday,8,31,Cloudy,0,0,15,300,Low
+Gym,Sunday,19,20,Sunny,0,0,0,100,Low
+Gym,Tuesday,19,25,Sunny,0,1,100,100,High
+Academic Block,Friday,13,31,Sunny,0,0,200,500,Moderate
+Academic Block,Wednesday,19,33,Cloudy,0,0,47,500,Low
+Gym,Saturday,15,32,Rainy,0,0,0,100,Low
+Canteen,Sunday,15,29,Rainy,0,0,0,300,Low
+Canteen,Tuesday,12,38,Sunny,0,0,124,300,Moderate
+Sports Complex,Sunday,12,23,Cloudy,0,0,0,250,Low
+Canteen,Tuesday,22,25,Cloudy,0,0,41,300,Low
+Academic Block,Saturday,15,20,Cloudy,0,1,233,500,Moderate
+Library,Wednesday,12,39,Cloudy,0,0,38,200,Low
+Gym,Friday,18,27,Rainy,1,0,0,100,Low
+Gym,Monday,16,40,Cloudy,0,0,0,100,Low
+Academic Block,Sunday,21,19,Sunny,0,0,0,500,Low
+Canteen,Saturday,14,26,Sunny,0,0,142,300,Moderate
+Canteen,Tuesday,10,28,Rainy,1,1,38,300,Low
+Canteen,Thursday,16,27,Cloudy,0,0,0,300,Low
+Library,Wednesday,9,20,Sunny,0,1,86,200,Moderate
+Canteen,Thursday,19,30,Rainy,0,0,150,300,Moderate
+Gym,Wednesday,22,25,Rainy,0,0,0,100,Low
+Sports Complex,Monday,15,21,Sunny,0,0,3,250,Low
+Academic Block,Thursday,13,32,Sunny,0,0,131,500,Low
+Gym,Sunday,11,32,Cloudy,0,0,0,100,Low
+Sports Complex,Friday,18,40,Sunny,0,0,76,250,Low
+Canteen,Friday,13,21,Cloudy,0,0,104,300,Low
+Sports Complex,Wednesday,21,39,Sunny,0,0,0,250,Low
+Gym,Wednesday,13,23,Rainy,0,0,0,100,Low
+Academic Block,Tuesday,9,22,Rainy,0,0,156,500,Low
+Canteen,Friday,17,26,Cloudy,0,0,27,300,Low
+Canteen,Saturday,22,20,Sunny,0,0,0,300,Low
+Canteen,Thursday,15,34,Cloudy,0,0,0,300,Low
+Library,Wednesday,14,38,Rainy,0,0,33,200,Low
+Canteen,Tuesday,15,21,Rainy,0,1,45,300,Low
+Gym,Wednesday,20,20,Rainy,0,0,77,100,High
+Academic Block,Saturday,21,37,Cloudy,0,0,3,500,Low
+Canteen,Thursday,17,25,Sunny,0,0,15,300,Low
+Academic Block,Tuesday,18,26,Cloudy,0,0,0,500,Low
+Academic Block,Monday,19,26,Cloudy,0,0,11,500,Low
+Library,Wednesday,19,21,Cloudy,0,0,94,200,Moderate
+Canteen,Friday,22,29,Sunny,0,0,0,300,Low
+Sports Complex,Tuesday,15,31,Cloudy,1,0,10,250,Low
+Academic Block,Friday,11,39,Cloudy,0,1,208,500,Moderate
+Sports Complex,Thursday,11,35,Cloudy,0,0,27,250,Low
+Gym,Wednesday,12,21,Sunny,0,0,33,100,Low
+Sports Complex,Sunday,21,32,Sunny,1,1,5,250,Low
+Canteen,Friday,20,37,Rainy,0,0,101,300,Low
+Gym,Saturday,13,40,Sunny,1,0,12,100,Low
+Library,Friday,13,39,Cloudy,0,0,23,200,Low
+Academic Block,Thursday,14,28,Rainy,1,0,175,500,Moderate
+Sports Complex,Saturday,17,33,Rainy,1,0,79,250,Low
+Library,Monday,9,37,Cloudy,0,0,0,200,Low
+Library,Wednesday,19,20,Sunny,0,0,120,200,Moderate
+Academic Block,Wednesday,13,36,Cloudy,0,0,196,500,Moderate
+Sports Complex,Thursday,16,39,Rainy,0,0,84,250,Low
+Canteen,Tuesday,10,40,Rainy,0,0,0,300,Low
+Gym,Sunday,10,29,Rainy,0,0,0,100,Low
+Canteen,Wednesday,10,23,Cloudy,0,0,19,300,Low
+Academic Block,Monday,10,25,Rainy,0,1,226,500,Moderate
+Gym,Friday,12,31,Sunny,0,0,33,100,Low
+Library,Friday,13,39,Sunny,1,0,79,200,Moderate
+Canteen,Wednesday,19,39,Sunny,0,0,139,300,Moderate
+Academic Block,Wednesday,22,39,Sunny,0,0,9,500,Low
+Library,Wednesday,21,37,Sunny,1,0,55,200,Low
+Library,Wednesday,13,27,Rainy,0,0,19,200,Low
+Library,Tuesday,14,39,Sunny,1,0,78,200,Moderate
+Canteen,Monday,14,33,Sunny,0,1,183,300,Moderate
+Academic Block,Tuesday,11,34,Rainy,0,0,169,500,Low
+Canteen,Monday,20,20,Sunny,0,0,179,300,Moderate
+Library,Tuesday,19,33,Rainy,0,0,96,200,Moderate
+Academic Block,Friday,8,24,Cloudy,0,0,55,500,Low
+Academic Block,Tuesday,17,38,Rainy,1,0,0,500,Low
+Canteen,Tuesday,14,30,Cloudy,0,0,148,300,Moderate
+Sports Complex,Saturday,16,27,Sunny,0,0,44,250,Low
+Gym,Sunday,16,39,Sunny,0,0,0,100,Low
+Canteen,Thursday,14,38,Cloudy,0,0,147,300,Moderate
+Canteen,Thursday,13,22,Cloudy,0,0,148,300,Moderate
+Canteen,Thursday,8,19,Sunny,0,0,18,300,Low
+Canteen,Monday,14,38,Rainy,0,1,174,300,Moderate
+Gym,Sunday,8,26,Cloudy,0,0,0,100,Low
+Sports Complex,Tuesday,12,27,Rainy,0,0,0,250,Low
+Gym,Tuesday,19,32,Rainy,0,0,40,100,Moderate
+Sports Complex,Friday,10,20,Rainy,0,0,21,250,Low
+Gym,Monday,19,31,Sunny,0,1,100,100,High
+Canteen,Monday,13,34,Sunny,0,0,116,300,Moderate
+Library,Monday,9,29,Sunny,0,0,85,200,Moderate
+Library,Thursday,16,40,Rainy,0,0,74,200,Moderate
+Gym,Thursday,22,36,Rainy,0,0,0,100,Low
+Academic Block,Thursday,8,21,Cloudy,1,0,11,500,Low
+Sports Complex,Friday,12,37,Cloudy,0,0,9,250,Low
+Canteen,Sunday,20,35,Rainy,1,0,72,300,Low
+Gym,Wednesday,10,24,Sunny,0,1,43,100,Moderate
+Sports Complex,Thursday,15,26,Sunny,0,1,80,250,Low
+Canteen,Thursday,14,18,Rainy,0,0,119,300,Moderate
+Library,Friday,17,20,Cloudy,0,0,120,200,Moderate
+Academic Block,Saturday,13,33,Rainy,0,0,195,500,Moderate
+Academic Block,Sunday,14,39,Sunny,0,0,104,500,Low
+Gym,Sunday,18,28,Rainy,0,1,43,100,Moderate
+Canteen,Sunday,22,18,Sunny,0,0,0,300,Low
+Gym,Sunday,15,36,Cloudy,0,0,0,100,Low
+Gym,Saturday,18,26,Sunny,0,0,53,100,Moderate
+Sports Complex,Monday,14,37,Sunny,1,0,29,250,Low
+Academic Block,Monday,9,35,Sunny,0,0,202,500,Moderate
+Sports Complex,Wednesday,8,36,Cloudy,0,0,2,250,Low
+Sports Complex,Wednesday,21,18,Sunny,0,1,88,250,Moderate
+Canteen,Friday,10,40,Rainy,0,0,0,300,Low
+Library,Monday,17,36,Sunny,0,0,73,200,Moderate
+Sports Complex,Friday,13,38,Cloudy,0,0,0,250,Low
+Gym,Sunday,22,27,Cloudy,0,0,0,100,Low
+Library,Sunday,22,21,Rainy,1,0,3,200,Low
+Canteen,Thursday,8,33,Rainy,0,1,106,300,Moderate
+Canteen,Sunday,9,30,Cloudy,0,0,0,300,Low
+Library,Wednesday,22,31,Sunny,0,0,32,200,Low
+Sports Complex,Tuesday,19,26,Rainy,0,0,72,250,Low
+Sports Complex,Sunday,20,31,Cloudy,0,0,0,250,Low
+Canteen,Monday,20,24,Cloudy,0,0,134,300,Moderate
+Gym,Tuesday,18,39,Sunny,0,0,28,100,Low
+Library,Thursday,22,29,Rainy,0,0,17,200,Low
+Gym,Saturday,11,24,Cloudy,0,0,0,100,Low
+Canteen,Thursday,11,36,Cloudy,0,1,59,300,Low
+Gym,Tuesday,9,21,Sunny,1,0,1,100,Low
+Library,Saturday,15,28,Cloudy,0,0,42,200,Low
+Academic Block,Wednesday,18,23,Sunny,0,1,93,500,Low
+Gym,Wednesday,11,33,Cloudy,1,0,0,100,Low
+Library,Friday,22,25,Cloudy,0,1,95,200,Moderate
+Academic Block,Sunday,16,28,Cloudy,0,0,186,500,Moderate
+Academic Block,Friday,16,34,Rainy,0,1,224,500,Moderate
+Sports Complex,Friday,22,34,Rainy,0,0,0,250,Low
+Canteen,Sunday,22,23,Rainy,0,0,0,300,Low
+Sports Complex,Monday,9,25,Sunny,0,0,0,250,Low
+Library,Friday,8,19,Cloudy,0,0,32,200,Low
+Sports Complex,Sunday,22,23,Cloudy,1,0,0,250,Low
+Library,Friday,21,37,Sunny,0,0,13,200,Low
+Canteen,Sunday,9,21,Sunny,0,0,0,300,Low
+Library,Sunday,16,22,Sunny,1,0,76,200,Moderate
+Library,Wednesday,11,39,Cloudy,0,0,21,200,Low
+Gym,Saturday,8,35,Rainy,1,0,0,100,Low
+Canteen,Wednesday,18,18,Cloudy,0,0,0,300,Low
+Canteen,Sunday,9,27,Sunny,0,0,0,300,Low
+Sports Complex,Tuesday,8,32,Cloudy,1,0,0,250,Low
+Canteen,Tuesday,17,21,Rainy,1,0,0,300,Low
+Canteen,Monday,11,31,Sunny,1,0,19,300,Low
+Sports Complex,Tuesday,21,26,Rainy,0,1,62,250,Low
+Gym,Saturday,22,40,Rainy,0,0,0,100,Low
+Gym,Thursday,21,36,Sunny,0,0,25,100,Low
+Canteen,Monday,13,31,Rainy,0,0,110,300,Moderate
+Gym,Sunday,10,29,Cloudy,1,0,0,100,Low
+Sports Complex,Monday,10,18,Rainy,0,0,26,250,Low
+Gym,Friday,13,25,Cloudy,0,0,0,100,Low
+Canteen,Saturday,20,21,Cloudy,0,0,107,300,Moderate
+Gym,Tuesday,17,35,Sunny,0,0,34,100,Low
+Library,Saturday,22,38,Cloudy,0,0,50,200,Low
+Sports Complex,Monday,14,40,Cloudy,0,0,15,250,Low
+Gym,Monday,12,19,Rainy,1,0,9,100,Low
+Sports Complex,Tuesday,10,32,Rainy,0,0,5,250,Low
+Canteen,Wednesday,14,26,Sunny,0,0,157,300,Moderate
+Canteen,Sunday,17,19,Cloudy,1,0,0,300,Low
+Canteen,Wednesday,19,33,Sunny,0,0,133,300,Moderate
+Academic Block,Monday,21,35,Cloudy,0,0,3,500,Low
+Academic Block,Saturday,22,18,Rainy,0,0,1,500,Low
+Gym,Friday,13,26,Sunny,0,0,0,100,Low
+Library,Tuesday,16,26,Sunny,0,0,105,200,Moderate
+Canteen,Wednesday,12,38,Cloudy,1,0,102,300,Low
+Academic Block,Friday,20,35,Sunny,0,0,13,500,Low
+Academic Block,Tuesday,18,37,Rainy,1,0,0,500,Low
+Sports Complex,Sunday,10,37,Cloudy,0,0,0,250,Low
+Academic Block,Monday,9,38,Rainy,0,1,260,500,Moderate
+Library,Sunday,10,28,Sunny,1,0,52,200,Low
+Academic Block,Thursday,12,39,Rainy,0,0,162,500,Low
+Canteen,Friday,14,23,Rainy,0,0,129,300,Moderate
+Canteen,Saturday,14,18,Cloudy,0,0,126,300,Moderate
+Canteen,Wednesday,9,31,Cloudy,0,1,50,300,Low
+Library,Friday,21,19,Cloudy,0,0,12,200,Low
+Library,Saturday,19,19,Rainy,1,0,96,200,Moderate
+Canteen,Thursday,21,33,Rainy,0,0,0,300,Low
+Gym,Saturday,21,38,Rainy,0,0,0,100,Low
+Gym,Saturday,11,38,Rainy,0,0,0,100,Low
+Gym,Tuesday,12,40,Sunny,0,0,18,100,Low
+Sports Complex,Saturday,8,38,Sunny,1,0,0,250,Low
+Canteen,Thursday,13,29,Rainy,0,0,134,300,Moderate
+Canteen,Monday,8,20,Cloudy,1,0,30,300,Low
+Library,Thursday,9,22,Rainy,1,0,95,200,Moderate
+Canteen,Saturday,15,36,Rainy,0,0,38,300,Low
+Gym,Thursday,12,21,Cloudy,1,0,0,100,Low
+Academic Block,Friday,17,29,Sunny,0,0,18,500,Low
+Canteen,Saturday,14,37,Rainy,0,0,70,300,Low
+Sports Complex,Thursday,13,29,Cloudy,1,0,42,250,Low
+Gym,Tuesday,15,25,Sunny,0,0,17,100,Low
+Library,Wednesday,9,37,Cloudy,0,0,10,200,Low
+Canteen,Monday,11,25,Cloudy,0,0,13,300,Low
+Library,Friday,9,35,Rainy,0,0,73,200,Moderate
+Canteen,Saturday,21,25,Sunny,1,0,0,300,Low
+Academic Block,Monday,18,19,Cloudy,0,0,12,500,Low
+Canteen,Wednesday,9,22,Cloudy,0,0,0,300,Low
+Library,Thursday,15,19,Sunny,0,0,15,200,Low
+Sports Complex,Wednesday,20,20,Cloudy,0,0,13,250,Low
+Academic Block,Tuesday,18,29,Cloudy,0,0,14,500,Low
+Canteen,Tuesday,15,29,Rainy,0,0,0,300,Low
+Sports Complex,Friday,12,28,Cloudy,0,0,27,250,Low
+Academic Block,Wednesday,22,32,Sunny,0,0,0,500,Low
+Academic Block,Tuesday,20,22,Rainy,0,0,0,500,Low
+Sports Complex,Sunday,11,25,Rainy,0,0,0,250,Low
+Academic Block,Tuesday,12,33,Sunny,0,0,185,500,Moderate
+Gym,Friday,9,31,Cloudy,0,1,85,100,High
+Canteen,Saturday,18,27,Cloudy,0,0,15,300,Low
+Gym,Tuesday,18,32,Cloudy,0,0,70,100,Moderate
+Gym,Tuesday,19,39,Rainy,0,0,33,100,Low
+Academic Block,Friday,10,26,Sunny,1,0,194,500,Moderate
+Library,Sunday,9,26,Cloudy,0,0,32,200,Low
+Canteen,Thursday,11,22,Cloudy,0,0,2,300,Low
+Canteen,Monday,18,20,Cloudy,1,0,43,300,Low
+Academic Block,Monday,18,26,Rainy,0,1,80,500,Low
+Gym,Wednesday,9,40,Sunny,0,0,7,100,Low
+Academic Block,Saturday,19,21,Rainy,0,0,0,500,Low
+Library,Tuesday,14,34,Rainy,0,0,23,200,Low
+Sports Complex,Thursday,22,40,Sunny,0,0,8,250,Low
+Sports Complex,Friday,10,30,Cloudy,0,0,6,250,Low
+Canteen,Friday,14,27,Cloudy,0,0,126,300,Moderate
+Canteen,Tuesday,17,23,Rainy,1,0,5,300,Low
+Sports Complex,Saturday,12,34,Sunny,0,0,0,250,Low
+Academic Block,Friday,15,23,Rainy,0,0,176,500,Moderate
+Library,Thursday,17,29,Cloudy,0,1,178,200,High
+Canteen,Wednesday,12,33,Cloudy,0,0,144,300,Moderate
+Library,Friday,10,18,Sunny,0,0,18,200,Low
+Gym,Monday,15,20,Sunny,0,0,0,100,Low
+Sports Complex,Tuesday,12,40,Rainy,0,0,0,250,Low
+Library,Sunday,16,34,Sunny,1,1,165,200,High
+Library,Wednesday,22,19,Rainy,0,0,41,200,Low
+Sports Complex,Sunday,9,38,Cloudy,0,0,0,250,Low
+Library,Friday,21,29,Sunny,0,0,33,200,Low
+Sports Complex,Tuesday,17,36,Cloudy,0,0,92,250,Moderate
+Academic Block,Monday,22,20,Cloudy,0,0,0,500,Low
+Academic Block,Monday,12,34,Sunny,0,0,131,500,Low
+Gym,Thursday,9,24,Sunny,0,1,81,100,High
+Canteen,Sunday,11,35,Cloudy,0,0,0,300,Low
+Gym,Wednesday,9,22,Cloudy,0,1,77,100,High
+Academic Block,Monday,19,29,Cloudy,0,0,28,500,Low
+Academic Block,Sunday,15,18,Rainy,0,0,121,500,Low
+Sports Complex,Thursday,9,27,Cloudy,0,0,12,250,Low
+Academic Block,Tuesday,8,21,Rainy,0,0,30,500,Low
+Academic Block,Wednesday,14,24,Rainy,0,0,212,500,Moderate
+Canteen,Friday,9,20,Rainy,0,1,42,300,Low
+Gym,Friday,19,33,Sunny,0,0,47,100,Moderate
+Library,Thursday,13,36,Sunny,0,0,16,200,Low
+Sports Complex,Wednesday,12,23,Rainy,0,0,21,250,Low
+Gym,Sunday,15,29,Sunny,0,1,10,100,Low
+Sports Complex,Wednesday,13,34,Sunny,0,0,9,250,Low
+Academic Block,Thursday,18,39,Rainy,0,1,47,500,Low
+Academic Block,Tuesday,19,22,Rainy,1,0,21,500,Low
+Canteen,Monday,16,25,Cloudy,0,0,42,300,Low
+Gym,Friday,17,28,Cloudy,1,0,61,100,Moderate
+Gym,Friday,14,30,Cloudy,1,0,55,100,Moderate
+Academic Block,Monday,9,35,Sunny,0,0,165,500,Low
+Gym,Saturday,13,23,Cloudy,1,0,0,100,Low
+Academic Block,Monday,20,25,Sunny,0,0,0,500,Low
+Canteen,Saturday,13,38,Sunny,0,0,130,300,Moderate
+Canteen,Sunday,17,33,Cloudy,0,0,0,300,Low
+Canteen,Saturday,20,26,Rainy,1,0,167,300,Moderate
+Sports Complex,Thursday,15,30,Rainy,0,0,23,250,Low
+Sports Complex,Sunday,17,33,Rainy,0,1,111,250,Moderate
+Sports Complex,Tuesday,10,24,Cloudy,0,0,31,250,Low
+Sports Complex,Sunday,22,23,Cloudy,0,0,0,250,Low
+Canteen,Wednesday,8,20,Rainy,0,1,57,300,Low
+Gym,Sunday,10,19,Cloudy,0,0,0,100,Low
+Canteen,Friday,16,19,Cloudy,0,1,42,300,Low
+Sports Complex,Monday,22,23,Sunny,1,0,30,250,Low
+Canteen,Friday,12,30,Cloudy,0,0,124,300,Moderate
+Gym,Monday,12,20,Rainy,1,0,0,100,Low
+Gym,Friday,9,39,Rainy,1,0,13,100,Low
+Gym,Monday,12,24,Cloudy,0,1,64,100,Moderate
+Sports Complex,Thursday,15,31,Rainy,0,0,34,250,Low
+Canteen,Friday,13,33,Sunny,0,0,155,300,Moderate
+Library,Friday,13,33,Cloudy,0,1,64,200,Low
+Gym,Friday,17,36,Sunny,0,0,51,100,Moderate
+Sports Complex,Friday,17,24,Cloudy,0,0,117,250,Moderate
+Sports Complex,Wednesday,8,40,Cloudy,0,0,0,250,Low
+Sports Complex,Wednesday,13,23,Sunny,0,0,22,250,Low
+Academic Block,Monday,8,34,Rainy,1,0,8,500,Low
+Library,Sunday,10,31,Rainy,0,0,7,200,Low
+Library,Sunday,17,20,Rainy,0,0,49,200,Low
+Library,Tuesday,18,18,Rainy,0,1,146,200,High
+Academic Block,Sunday,8,18,Sunny,1,0,0,500,Low
+Academic Block,Thursday,9,38,Sunny,0,0,168,500,Low
+Library,Sunday,16,33,Cloudy,0,0,54,200,Low
+Gym,Saturday,15,28,Sunny,0,0,0,100,Low
+Library,Tuesday,13,19,Sunny,0,0,61,200,Low
+Sports Complex,Saturday,17,38,Sunny,1,0,95,250,Moderate
+Gym,Monday,10,24,Cloudy,0,0,0,100,Low
+Gym,Monday,10,22,Cloudy,0,0,0,100,Low
+Gym,Friday,8,27,Cloudy,1,1,31,100,Low
+Canteen,Monday,8,18,Cloudy,0,1,97,300,Low
+Canteen,Friday,22,21,Cloudy,0,0,26,300,Low
+Gym,Saturday,10,36,Cloudy,0,0,0,100,Low
+Library,Monday,13,30,Rainy,0,1,78,200,Moderate
+Sports Complex,Thursday,9,29,Sunny,0,1,58,250,Low
+Academic Block,Friday,10,26,Cloudy,0,0,184,500,Moderate
+Academic Block,Monday,10,30,Rainy,1,0,173,500,Low
+Library,Thursday,22,29,Rainy,1,0,71,200,Moderate
+Sports Complex,Tuesday,17,29,Cloudy,0,0,137,250,Moderate
+Gym,Friday,10,38,Cloudy,0,0,0,100,Low
+Canteen,Thursday,8,21,Cloudy,0,1,77,300,Low
+Academic Block,Saturday,19,39,Sunny,0,0,0,500,Low
+Sports Complex,Thursday,21,25,Cloudy,0,1,98,250,Moderate
+Gym,Sunday,18,25,Cloudy,0,0,4,100,Low
+Canteen,Tuesday,20,24,Sunny,0,1,176,300,Moderate
+Sports Complex,Tuesday,19,38,Sunny,0,0,91,250,Moderate
+Sports Complex,Thursday,8,28,Rainy,0,0,1,250,Low
+Library,Monday,13,19,Sunny,1,1,183,200,High
+Canteen,Tuesday,18,26,Cloudy,0,0,23,300,Low
+Canteen,Sunday,19,20,Cloudy,0,0,89,300,Low
+Canteen,Monday,20,38,Sunny,0,0,129,300,Moderate
+Library,Friday,9,36,Cloudy,0,0,17,200,Low
+Canteen,Wednesday,13,40,Sunny,0,0,139,300,Moderate
+Academic Block,Sunday,20,35,Sunny,0,0,0,500,Low
+Gym,Saturday,11,28,Rainy,1,0,0,100,Low
+Canteen,Monday,18,33,Cloudy,0,0,12,300,Low
+Gym,Tuesday,15,40,Cloudy,0,0,0,100,Low
+Library,Monday,12,20,Cloudy,0,0,36,200,Low
+Sports Complex,Monday,8,38,Rainy,1,0,0,250,Low
+Sports Complex,Monday,22,25,Cloudy,1,0,41,250,Low
+Academic Block,Tuesday,15,31,Cloudy,1,0,150,500,Low
+Library,Sunday,21,31,Sunny,1,0,66,200,Low
+Gym,Sunday,16,19,Sunny,0,0,0,100,Low
+Academic Block,Friday,12,37,Rainy,1,0,191,500,Moderate
+Library,Tuesday,16,23,Sunny,0,0,102,200,Moderate
+Academic Block,Monday,16,36,Rainy,0,0,167,500,Low
+Sports Complex,Monday,22,39,Rainy,0,1,63,250,Low
+Library,Tuesday,11,33,Cloudy,0,0,23,200,Low
+Canteen,Sunday,16,31,Cloudy,0,1,37,300,Low
+Canteen,Friday,19,35,Rainy,0,0,116,300,Moderate
+Library,Tuesday,15,35,Sunny,0,0,19,200,Low
+Sports Complex,Sunday,12,31,Rainy,0,0,0,250,Low
+Library,Sunday,16,28,Sunny,0,0,86,200,Moderate
+Sports Complex,Tuesday,14,31,Sunny,1,0,17,250,Low
+Library,Friday,13,34,Rainy,0,0,0,200,Low
+Academic Block,Tuesday,17,38,Rainy,0,0,0,500,Low
+Sports Complex,Saturday,22,34,Rainy,0,0,0,250,Low
+Library,Friday,9,28,Sunny,0,0,54,200,Low
+Gym,Thursday,16,19,Sunny,0,0,38,100,Moderate
+Library,Sunday,8,22,Cloudy,1,0,36,200,Low
+Sports Complex,Tuesday,16,31,Cloudy,1,0,91,250,Moderate
+Sports Complex,Tuesday,8,31,Cloudy,0,1,93,250,Moderate
+Gym,Monday,18,37,Cloudy,0,1,44,100,Moderate
+Academic Block,Saturday,17,39,Rainy,0,0,0,500,Low
+Gym,Sunday,18,34,Rainy,0,0,0,100,Low
+Sports Complex,Friday,22,35,Rainy,0,0,0,250,Low
+Academic Block,Thursday,13,35,Cloudy,0,0,146,500,Low
+Gym,Friday,18,22,Cloudy,0,0,44,100,Moderate
+Canteen,Wednesday,16,20,Rainy,0,0,17,300,Low
+Gym,Saturday,12,37,Cloudy,0,1,63,100,Moderate
+Academic Block,Saturday,15,26,Sunny,1,0,164,500,Low
+Gym,Sunday,9,23,Cloudy,0,1,33,100,Low
+Academic Block,Friday,9,19,Rainy,0,0,166,500,Low
+Gym,Tuesday,15,22,Cloudy,0,1,89,100,High
+Gym,Saturday,13,18,Cloudy,1,0,0,100,Low
+Sports Complex,Tuesday,18,39,Cloudy,0,1,151,250,Moderate
+Academic Block,Wednesday,9,31,Cloudy,0,0,196,500,Moderate
+Academic Block,Wednesday,11,22,Sunny,1,0,203,500,Moderate
+Canteen,Monday,12,19,Rainy,0,0,113,300,Moderate
+Sports Complex,Tuesday,13,21,Cloudy,0,0,4,250,Low
+Academic Block,Friday,10,29,Rainy,0,1,231,500,Moderate
+Gym,Sunday,14,40,Sunny,0,0,0,100,Low
+Gym,Tuesday,16,33,Rainy,0,0,13,100,Low
+Academic Block,Monday,10,24,Rainy,0,0,197,500,Moderate
+Canteen,Sunday,11,36,Rainy,0,0,0,300,Low
+Canteen,Wednesday,21,39,Rainy,0,0,0,300,Low
+Canteen,Thursday,13,23,Rainy,0,1,193,300,Moderate
+Canteen,Friday,8,27,Cloudy,1,0,18,300,Low
+Academic Block,Monday,22,23,Rainy,1,0,15,500,Low
+Library,Saturday,15,22,Sunny,0,1,104,200,Moderate
+Canteen,Monday,15,40,Rainy,1,0,10,300,Low
+Canteen,Saturday,13,28,Rainy,0,0,90,300,Low
+Sports Complex,Wednesday,19,25,Cloudy,0,0,117,250,Moderate
+Academic Block,Saturday,20,26,Sunny,1,0,0,500,Low
+Sports Complex,Tuesday,12,22,Cloudy,0,0,0,250,Low
+Canteen,Monday,8,26,Rainy,0,1,55,300,Low
+Library,Monday,16,28,Cloudy,0,0,116,200,Moderate
+Library,Saturday,11,29,Rainy,0,0,0,200,Low
+Gym,Sunday,11,37,Rainy,0,1,41,100,Moderate
+Gym,Sunday,19,24,Rainy,0,1,79,100,High
+Canteen,Monday,16,19,Sunny,0,0,53,300,Low
+Canteen,Thursday,19,32,Rainy,0,0,143,300,Moderate
+Canteen,Thursday,12,26,Rainy,1,1,204,300,Moderate
+Canteen,Wednesday,13,22,Sunny,0,0,150,300,Moderate
+Gym,Sunday,14,24,Cloudy,0,1,44,100,Moderate
+Library,Thursday,18,18,Cloudy,0,0,89,200,Moderate
+Gym,Sunday,19,27,Sunny,0,1,81,100,High
+Library,Wednesday,15,25,Cloudy,0,0,34,200,Low
+Academic Block,Tuesday,22,29,Rainy,0,0,0,500,Low
+Library,Sunday,9,32,Cloudy,1,0,20,200,Low
+Gym,Tuesday,13,39,Sunny,0,1,44,100,Moderate
+Canteen,Thursday,13,28,Cloudy,1,0,157,300,Moderate
+Academic Block,Saturday,18,37,Sunny,0,1,52,500,Low
+Gym,Thursday,10,31,Rainy,0,1,73,100,High
+Library,Sunday,18,39,Cloudy,0,0,49,200,Low
+Library,Friday,10,23,Cloudy,1,0,74,200,Moderate
+Library,Wednesday,17,20,Cloudy,1,0,127,200,Moderate
+Gym,Saturday,13,26,Cloudy,0,0,9,100,Low
+Library,Saturday,19,38,Rainy,0,0,72,200,Moderate
+Canteen,Thursday,18,24,Sunny,0,0,8,300,Low
+Library,Monday,11,38,Sunny,1,0,76,200,Moderate
+Sports Complex,Saturday,14,18,Rainy,0,0,0,250,Low
+Academic Block,Wednesday,22,21,Sunny,0,0,36,500,Low
+Library,Wednesday,9,24,Rainy,0,1,104,200,Moderate
+Sports Complex,Friday,8,38,Rainy,0,0,0,250,Low
+Gym,Saturday,20,24,Sunny,0,0,50,100,Moderate
+Sports Complex,Wednesday,14,19,Rainy,0,1,21,250,Low
+Library,Monday,8,18,Rainy,0,0,43,200,Low
+Gym,Monday,8,30,Sunny,0,0,25,100,Low
+Gym,Monday,14,31,Sunny,0,1,89,100,High
+Library,Saturday,20,19,Rainy,0,0,73,200,Moderate
+Sports Complex,Sunday,16,40,Rainy,0,0,51,250,Low
+Academic Block,Monday,12,31,Cloudy,1,0,210,500,Moderate
+Library,Wednesday,8,19,Rainy,1,0,35,200,Low
+Library,Wednesday,20,18,Sunny,0,0,63,200,Low
+Gym,Sunday,8,20,Rainy,0,0,0,100,Low
+Sports Complex,Wednesday,8,25,Sunny,0,1,72,250,Low
+Canteen,Tuesday,17,28,Cloudy,1,0,0,300,Low
+Gym,Tuesday,16,30,Sunny,0,0,0,100,Low
+Sports Complex,Sunday,17,25,Rainy,0,0,72,250,Low
+Gym,Tuesday,8,31,Cloudy,1,0,46,100,Moderate
+Gym,Thursday,11,18,Sunny,0,0,20,100,Low
+Library,Sunday,14,26,Cloudy,0,0,0,200,Low
+Gym,Sunday,18,32,Sunny,1,1,100,100,High
+Library,Tuesday,9,24,Rainy,1,0,64,200,Low
+Canteen,Wednesday,17,24,Cloudy,0,0,0,300,Low
+Library,Tuesday,15,18,Rainy,0,0,35,200,Low
+Academic Block,Saturday,11,35,Sunny,0,0,183,500,Moderate
+Academic Block,Friday,18,40,Sunny,0,0,11,500,Low
+Gym,Wednesday,10,28,Sunny,0,0,2,100,Low
+Canteen,Thursday,20,28,Rainy,0,0,143,300,Moderate
+Canteen,Tuesday,10,18,Sunny,1,0,0,300,Low
+Academic Block,Wednesday,16,39,Cloudy,1,0,162,500,Low
+Academic Block,Friday,11,26,Sunny,0,0,173,500,Low
+Canteen,Wednesday,14,26,Cloudy,0,0,124,300,Moderate
+Library,Wednesday,12,24,Rainy,0,0,10,200,Low
+Canteen,Saturday,21,25,Sunny,0,1,51,300,Low
+Gym,Monday,17,21,Sunny,0,1,100,100,High
+Canteen,Friday,18,19,Sunny,0,0,29,300,Low
+Canteen,Monday,17,38,Sunny,0,1,67,300,Low
+Library,Friday,16,39,Sunny,0,0,75,200,Moderate
+Library,Wednesday,19,23,Sunny,0,0,98,200,Moderate
+Sports Complex,Tuesday,21,21,Sunny,1,0,0,250,Low
+Gym,Saturday,17,22,Sunny,0,0,48,100,Moderate
+Canteen,Monday,14,38,Sunny,0,0,157,300,Moderate
+Canteen,Thursday,21,33,Sunny,0,0,0,300,Low
+Academic Block,Monday,20,18,Sunny,0,0,9,500,Low
+Gym,Monday,8,19,Sunny,0,0,12,100,Low
+Gym,Friday,18,34,Rainy,1,0,19,100,Low
+Library,Wednesday,11,33,Sunny,0,0,45,200,Low
+Academic Block,Saturday,17,20,Sunny,1,0,0,500,Low
+Canteen,Tuesday,19,18,Sunny,0,1,215,300,High
+Sports Complex,Thursday,15,27,Cloudy,0,0,16,250,Low
+Gym,Thursday,11,38,Cloudy,0,0,0,100,Low
+Canteen,Saturday,16,31,Rainy,1,0,0,300,Low
+Academic Block,Tuesday,22,33,Rainy,1,0,3,500,Low
+Library,Saturday,22,28,Cloudy,1,0,44,200,Low
+Library,Wednesday,22,27,Sunny,0,0,27,200,Low
+Library,Tuesday,9,33,Sunny,1,0,89,200,Moderate
+Canteen,Wednesday,16,33,Cloudy,0,0,0,300,Low
+Canteen,Thursday,12,26,Sunny,0,0,153,300,Moderate
+Gym,Saturday,13,29,Sunny,1,0,0,100,Low
+Gym,Friday,16,20,Sunny,1,0,29,100,Low
+Canteen,Tuesday,17,35,Cloudy,0,0,9,300,Low
+Academic Block,Sunday,10,20,Rainy,0,0,130,500,Low
+Sports Complex,Thursday,12,28,Rainy,0,0,24,250,Low
+Academic Block,Thursday,18,29,Cloudy,0,1,109,500,Low
+Sports Complex,Friday,16,21,Sunny,0,0,132,250,Moderate
+Canteen,Friday,14,36,Rainy,0,0,80,300,Low
+Sports Complex,Tuesday,16,18,Cloudy,0,0,133,250,Moderate
+Library,Monday,15,30,Cloudy,1,0,81,200,Moderate
+Academic Block,Wednesday,20,29,Cloudy,0,0,42,500,Low
+Gym,Monday,10,39,Sunny,1,1,55,100,Moderate
+Library,Friday,21,32,Rainy,0,0,50,200,Low
+Library,Saturday,19,28,Sunny,0,0,88,200,Moderate
+Library,Saturday,16,19,Sunny,0,0,57,200,Low
+Library,Saturday,20,37,Sunny,0,0,110,200,Moderate
+Gym,Tuesday,8,24,Rainy,0,0,17,100,Low
+Gym,Monday,12,24,Rainy,0,0,0,100,Low
+Gym,Monday,17,26,Rainy,0,0,31,100,Low
+Gym,Friday,16,30,Rainy,0,0,26,100,Low
+Gym,Monday,20,25,Rainy,0,0,49,100,Moderate
+Academic Block,Monday,15,21,Rainy,0,0,213,500,Moderate
+Academic Block,Wednesday,19,35,Cloudy,0,0,43,500,Low
+Academic Block,Monday,19,38,Sunny,0,0,20,500,Low
+Library,Monday,16,25,Sunny,0,1,173,200,High
+Library,Saturday,21,35,Sunny,0,0,5,200,Low
+Canteen,Sunday,19,33,Cloudy,0,0,53,300,Low
+Gym,Tuesday,9,27,Rainy,0,0,12,100,Low
+Academic Block,Sunday,8,34,Cloudy,0,0,0,500,Low
+Academic Block,Sunday,20,19,Rainy,0,0,0,500,Low
+Library,Wednesday,19,26,Sunny,0,0,118,200,Moderate
+Sports Complex,Saturday,20,35,Rainy,0,1,47,250,Low
+Academic Block,Sunday,22,24,Cloudy,0,0,0,500,Low
+Sports Complex,Sunday,19,22,Rainy,0,0,68,250,Low
+Academic Block,Thursday,22,26,Rainy,0,0,0,500,Low
+Sports Complex,Friday,15,29,Cloudy,1,0,0,250,Low
+Library,Monday,21,35,Rainy,0,1,89,200,Moderate
+Canteen,Wednesday,16,30,Sunny,1,0,23,300,Low
+Sports Complex,Sunday,11,19,Sunny,0,0,0,250,Low
+Sports Complex,Friday,8,37,Rainy,0,1,43,250,Low
+Gym,Wednesday,21,32,Cloudy,0,0,20,100,Low
+Canteen,Saturday,17,35,Sunny,0,0,0,300,Low
+Sports Complex,Friday,18,29,Rainy,0,0,94,250,Moderate
+Gym,Tuesday,20,31,Cloudy,0,0,45,100,Moderate
+Sports Complex,Wednesday,20,21,Cloudy,0,0,0,250,Low
+Canteen,Monday,16,34,Cloudy,0,0,35,300,Low
+Sports Complex,Sunday,10,40,Sunny,0,0,0,250,Low
+Canteen,Wednesday,15,32,Cloudy,1,0,5,300,Low
+Sports Complex,Sunday,22,24,Rainy,0,0,0,250,Low
+Canteen,Monday,14,33,Sunny,0,0,163,300,Moderate
+Library,Monday,11,24,Rainy,0,1,130,200,Moderate
+Sports Complex,Wednesday,19,30,Cloudy,1,1,167,250,Moderate
+Library,Friday,14,27,Sunny,1,0,97,200,Moderate
+Library,Wednesday,13,40,Cloudy,0,0,31,200,Low
+Gym,Friday,13,24,Rainy,0,0,0,100,Low
+Academic Block,Friday,16,18,Rainy,0,1,251,500,Moderate
+Academic Block,Sunday,17,33,Sunny,0,0,0,500,Low
+Library,Saturday,13,30,Cloudy,1,0,61,200,Low
+Canteen,Friday,17,21,Cloudy,0,0,0,300,Low
+Canteen,Tuesday,8,38,Sunny,0,0,0,300,Low
+Gym,Thursday,8,22,Rainy,1,1,61,100,Moderate
+Library,Sunday,15,18,Sunny,1,0,48,200,Low
+Canteen,Tuesday,10,34,Rainy,0,0,0,300,Low
+Canteen,Monday,15,34,Cloudy,0,1,59,300,Low
+Academic Block,Monday,9,22,Cloudy,0,0,207,500,Moderate
+Gym,Sunday,11,23,Sunny,1,0,0,100,Low
+Library,Saturday,19,34,Cloudy,0,0,69,200,Low
+Gym,Wednesday,13,27,Sunny,0,0,0,100,Low
+Library,Wednesday,20,20,Sunny,0,1,167,200,High
+Academic Block,Wednesday,11,40,Sunny,0,1,271,500,Moderate
+Library,Friday,18,20,Sunny,0,0,82,200,Moderate
+Gym,Wednesday,12,31,Sunny,0,0,0,100,Low
+Canteen,Saturday,14,18,Rainy,1,0,125,300,Moderate
+Sports Complex,Friday,16,30,Rainy,0,1,182,250,High
+Gym,Saturday,17,30,Sunny,0,0,68,100,Moderate
+Academic Block,Friday,10,24,Sunny,0,0,201,500,Moderate
+Canteen,Tuesday,9,28,Rainy,0,1,69,300,Low
+Library,Saturday,14,33,Cloudy,0,0,40,200,Low
+Library,Wednesday,17,23,Rainy,0,0,101,200,Moderate
+Academic Block,Sunday,13,39,Cloudy,0,0,147,500,Low
+Canteen,Thursday,14,30,Sunny,1,0,116,300,Moderate
+Canteen,Wednesday,11,20,Sunny,0,0,0,300,Low
+Academic Block,Tuesday,19,38,Rainy,0,0,31,500,Low
+Academic Block,Wednesday,17,32,Cloudy,0,0,0,500,Low
+Gym,Thursday,8,20,Rainy,0,0,0,100,Low
+Library,Thursday,20,21,Sunny,0,0,125,200,Moderate
+Sports Complex,Monday,14,21,Sunny,1,0,0,250,Low
+Canteen,Monday,17,20,Cloudy,0,1,42,300,Low
+Gym,Saturday,8,39,Cloudy,0,0,0,100,Low
+Academic Block,Monday,20,23,Sunny,1,0,0,500,Low
+Sports Complex,Saturday,22,33,Rainy,0,0,5,250,Low
+Sports Complex,Thursday,17,27,Sunny,1,0,92,250,Moderate
+Academic Block,Wednesday,14,30,Sunny,0,0,182,500,Moderate
+Sports Complex,Wednesday,20,24,Rainy,0,0,21,250,Low
+Sports Complex,Sunday,8,22,Sunny,0,0,0,250,Low
+Academic Block,Thursday,9,22,Sunny,0,0,204,500,Moderate
+Canteen,Monday,8,25,Sunny,0,1,48,300,Low
+Canteen,Sunday,9,37,Cloudy,0,0,0,300,Low
+Library,Tuesday,10,33,Cloudy,0,0,29,200,Low
+Library,Tuesday,15,26,Sunny,0,0,62,200,Low
+Gym,Monday,12,24,Cloudy,1,0,2,100,Low
+Library,Tuesday,10,31,Cloudy,0,1,68,200,Low
+Academic Block,Saturday,11,20,Rainy,1,0,160,500,Low
+Academic Block,Monday,22,22,Sunny,0,0,18,500,Low
+Gym,Friday,14,18,Rainy,0,1,30,100,Low
+Library,Saturday,19,39,Cloudy,0,0,83,200,Moderate
+Academic Block,Wednesday,19,28,Rainy,0,0,0,500,Low
+Sports Complex,Saturday,16,26,Sunny,0,0,68,250,Low
+Sports Complex,Wednesday,8,18,Cloudy,1,0,0,250,Low
+Canteen,Monday,9,18,Rainy,1,0,15,300,Low
+Gym,Tuesday,9,38,Rainy,1,0,0,100,Low
+Library,Sunday,22,33,Rainy,0,0,0,200,Low
+Library,Saturday,13,33,Sunny,0,0,14,200,Low
+Gym,Monday,20,25,Sunny,0,0,81,100,High
+Academic Block,Monday,16,35,Cloudy,0,0,167,500,Low
+Sports Complex,Monday,15,19,Cloudy,1,0,7,250,Low
+Sports Complex,Friday,14,39,Cloudy,0,0,0,250,Low
+Canteen,Sunday,12,39,Sunny,0,0,107,300,Moderate
+Canteen,Friday,18,39,Rainy,1,0,0,300,Low
+Library,Thursday,11,38,Sunny,0,0,39,200,Low
+Sports Complex,Friday,8,26,Cloudy,0,0,24,250,Low
+Canteen,Tuesday,12,32,Sunny,0,0,141,300,Moderate
+Academic Block,Tuesday,17,18,Sunny,0,0,30,500,Low
+Gym,Wednesday,14,21,Rainy,0,0,0,100,Low
+Gym,Monday,19,23,Sunny,0,0,54,100,Moderate
+Gym,Wednesday,11,28,Rainy,0,0,18,100,Low
+Sports Complex,Friday,21,40,Cloudy,0,0,0,250,Low
+Gym,Sunday,13,21,Cloudy,0,0,0,100,Low
+Academic Block,Saturday,13,27,Rainy,1,0,158,500,Low
+Canteen,Tuesday,20,30,Rainy,0,1,186,300,Moderate
+Gym,Wednesday,19,25,Cloudy,0,0,37,100,Moderate
+Canteen,Tuesday,22,23,Sunny,1,0,0,300,Low
+Academic Block,Friday,15,36,Cloudy,0,0,184,500,Moderate
+Academic Block,Friday,9,27,Sunny,0,0,244,500,Moderate
+Library,Friday,9,23,Cloudy,0,0,56,200,Low
+Sports Complex,Sunday,18,24,Sunny,0,0,78,250,Low
+Sports Complex,Saturday,8,33,Sunny,0,0,15,250,Low
+Gym,Friday,14,31,Rainy,0,1,31,100,Low
+Academic Block,Thursday,22,25,Rainy,0,0,17,500,Low
+Sports Complex,Friday,12,18,Rainy,0,0,37,250,Low
+Academic Block,Monday,10,23,Cloudy,0,0,172,500,Low
+Library,Sunday,15,22,Sunny,0,0,0,200,Low
+Gym,Wednesday,17,24,Sunny,0,0,21,100,Low
+Library,Sunday,12,19,Sunny,0,0,9,200,Low
+Canteen,Sunday,14,27,Cloudy,0,1,162,300,Moderate
+Gym,Wednesday,20,29,Sunny,0,0,58,100,Moderate
+Sports Complex,Sunday,22,18,Rainy,0,0,0,250,Low
+Library,Saturday,21,26,Cloudy,0,0,32,200,Low
+Sports Complex,Wednesday,13,33,Cloudy,0,0,0,250,Low
+Canteen,Monday,14,32,Rainy,0,0,101,300,Low
+Library,Wednesday,18,40,Cloudy,0,0,80,200,Moderate
+Academic Block,Monday,13,29,Cloudy,0,1,265,500,Moderate
+Gym,Sunday,16,25,Rainy,0,1,0,100,Low
+Sports Complex,Tuesday,11,39,Sunny,0,0,43,250,Low
+Academic Block,Wednesday,22,30,Cloudy,0,0,0,500,Low
+Canteen,Sunday,12,33,Cloudy,0,0,94,300,Low
+Gym,Thursday,14,23,Sunny,0,0,37,100,Moderate
+Gym,Tuesday,8,36,Rainy,0,0,0,100,Low
+Academic Block,Sunday,18,23,Rainy,0,0,0,500,Low
+Library,Monday,16,40,Sunny,0,0,116,200,Moderate
+Academic Block,Sunday,10,34,Rainy,1,1,218,500,Moderate
+Library,Thursday,21,21,Sunny,0,1,98,200,Moderate
+Gym,Sunday,20,23,Rainy,0,0,0,100,Low
+Canteen,Saturday,16,26,Sunny,0,1,67,300,Low
+Canteen,Thursday,10,24,Cloudy,0,0,32,300,Low
+Gym,Saturday,22,33,Cloudy,1,1,70,100,Moderate
+Academic Block,Friday,15,37,Rainy,0,0,154,500,Low
+Sports Complex,Sunday,20,36,Cloudy,0,0,0,250,Low
+Library,Tuesday,20,32,Cloudy,0,0,64,200,Low
+Gym,Wednesday,15,37,Cloudy,0,0,20,100,Low
+Library,Saturday,13,38,Rainy,0,0,0,200,Low
+Canteen,Wednesday,10,21,Rainy,1,0,19,300,Low
+Sports Complex,Monday,17,40,Sunny,0,0,122,250,Moderate
+Canteen,Monday,21,21,Sunny,0,0,32,300,Low
+Canteen,Saturday,22,39,Cloudy,0,0,0,300,Low
+Gym,Thursday,17,26,Rainy,0,0,47,100,Moderate
+Gym,Thursday,9,36,Cloudy,0,1,29,100,Low
+Sports Complex,Saturday,10,35,Rainy,1,0,0,250,Low
+Canteen,Tuesday,17,32,Rainy,0,0,0,300,Low
+Gym,Monday,15,29,Rainy,0,0,10,100,Low
+Sports Complex,Thursday,8,36,Cloudy,0,0,5,250,Low
+Academic Block,Sunday,14,21,Cloudy,0,1,223,500,Moderate
+Academic Block,Tuesday,14,19,Rainy,0,0,168,500,Low
+Sports Complex,Sunday,14,26,Cloudy,0,0,0,250,Low
+Library,Sunday,18,34,Sunny,0,1,121,200,Moderate
+Academic Block,Wednesday,8,40,Rainy,1,0,0,500,Low
+Academic Block,Saturday,20,23,Cloudy,0,1,28,500,Low
+Academic Block,Tuesday,20,18,Rainy,1,0,9,500,Low
+Academic Block,Sunday,17,36,Sunny,0,0,0,500,Low
+Sports Complex,Tuesday,21,33,Cloudy,1,0,0,250,Low
+Library,Thursday,10,33,Cloudy,0,0,26,200,Low
+Sports Complex,Friday,18,24,Sunny,0,0,103,250,Moderate
+Library,Friday,11,36,Cloudy,0,0,19,200,Low
+Sports Complex,Saturday,12,37,Cloudy,0,0,0,250,Low
+Canteen,Tuesday,20,27,Sunny,0,0,150,300,Moderate
+Library,Friday,17,23,Rainy,0,0,63,200,Low
+Canteen,Friday,11,25,Rainy,1,0,0,300,Low
+Academic Block,Wednesday,17,19,Cloudy,0,0,0,500,Low
+Gym,Saturday,10,18,Cloudy,0,0,0,100,Low
+Academic Block,Monday,13,18,Sunny,0,0,181,500,Moderate
+Sports Complex,Friday,17,27,Rainy,1,0,88,250,Moderate
+Sports Complex,Tuesday,21,34,Cloudy,0,0,22,250,Low
+Gym,Saturday,18,20,Sunny,1,0,6,100,Low
+Sports Complex,Tuesday,21,34,Sunny,0,0,3,250,Low
+Sports Complex,Friday,19,29,Sunny,0,0,103,250,Moderate
+Gym,Tuesday,22,29,Sunny,0,1,64,100,Moderate
+Gym,Monday,17,32,Cloudy,0,0,70,100,Moderate
+Sports Complex,Sunday,16,38,Rainy,1,0,73,250,Low
+Canteen,Friday,21,39,Rainy,0,0,0,300,Low
+Sports Complex,Wednesday,22,20,Rainy,1,1,81,250,Low
+Library,Sunday,16,25,Sunny,0,0,54,200,Low
+Canteen,Thursday,22,29,Rainy,0,0,26,300,Low
+Academic Block,Saturday,17,31,Rainy,0,0,0,500,Low
+Library,Thursday,17,36,Rainy,0,0,69,200,Low
+Gym,Sunday,13,35,Rainy,1,0,0,100,Low
+Canteen,Tuesday,20,29,Rainy,0,0,127,300,Moderate
+Sports Complex,Friday,19,29,Cloudy,0,0,111,250,Moderate
+Canteen,Tuesday,16,30,Rainy,0,0,0,300,Low
+Library,Thursday,13,23,Rainy,0,0,23,200,Low
+Gym,Sunday,17,35,Cloudy,0,0,0,100,Low
+Library,Wednesday,17,29,Rainy,0,0,73,200,Moderate
+Library,Saturday,12,38,Rainy,0,0,22,200,Low
+Sports Complex,Saturday,12,30,Cloudy,0,0,0,250,Low
+Gym,Monday,9,38,Sunny,0,0,10,100,Low
+Academic Block,Monday,17,34,Cloudy,0,1,68,500,Low
+Sports Complex,Saturday,18,33,Cloudy,0,0,99,250,Moderate
+Library,Saturday,14,39,Rainy,0,0,6,200,Low
+Library,Sunday,9,20,Cloudy,0,0,8,200,Low
+Gym,Tuesday,20,30,Rainy,0,0,15,100,Low
+Academic Block,Saturday,19,30,Sunny,0,1,40,500,Low
+Gym,Thursday,13,25,Rainy,0,0,10,100,Low
+Sports Complex,Friday,13,27,Rainy,0,0,0,250,Low
+Sports Complex,Friday,9,40,Cloudy,0,0,0,250,Low
+Academic Block,Sunday,10,40,Rainy,0,0,137,500,Low
+Library,Wednesday,12,37,Cloudy,0,1,119,200,Moderate
+Gym,Tuesday,11,25,Rainy,0,0,0,100,Low
+Academic Block,Saturday,20,20,Rainy,0,0,0,500,Low
+Gym,Friday,20,26,Sunny,0,0,33,100,Low
+Canteen,Sunday,22,34,Rainy,0,1,4,300,Low
+Library,Tuesday,10,18,Sunny,1,1,161,200,High
+Gym,Friday,21,38,Rainy,0,0,0,100,Low
+Gym,Saturday,14,18,Cloudy,0,0,0,100,Low
+Canteen,Saturday,8,38,Rainy,1,0,0,300,Low
+Sports Complex,Thursday,16,32,Sunny,0,0,111,250,Moderate
+Sports Complex,Friday,21,18,Cloudy,1,0,11,250,Low
+Library,Monday,10,29,Rainy,0,0,45,200,Low
+Sports Complex,Monday,12,36,Cloudy,0,1,63,250,Low
+Sports Complex,Thursday,20,38,Cloudy,0,0,0,250,Low
+Sports Complex,Friday,13,24,Cloudy,0,0,0,250,Low
+Gym,Thursday,12,38,Sunny,1,0,28,100,Low
+Library,Tuesday,22,31,Sunny,0,1,105,200,Moderate
+Academic Block,Friday,13,28,Rainy,0,0,188,500,Moderate
+Sports Complex,Thursday,22,30,Rainy,0,0,7,250,Low
+Canteen,Thursday,22,27,Rainy,0,0,0,300,Low
+Library,Friday,16,37,Rainy,0,0,116,200,Moderate
+Academic Block,Friday,12,28,Rainy,0,0,149,500,Low
+Canteen,Saturday,10,35,Sunny,0,0,0,300,Low
+Academic Block,Friday,16,37,Cloudy,0,0,172,500,Low
+Canteen,Monday,16,22,Rainy,0,0,6,300,Low
+Gym,Saturday,11,30,Rainy,0,1,41,100,Moderate
+Library,Wednesday,22,38,Rainy,0,0,8,200,Low
+Academic Block,Monday,13,32,Rainy,0,0,175,500,Moderate
+Sports Complex,Friday,8,19,Cloudy,1,0,29,250,Low
+Academic Block,Tuesday,18,32,Cloudy,0,1,70,500,Low
+Gym,Tuesday,11,19,Sunny,0,0,0,100,Low
+Gym,Saturday,22,27,Cloudy,1,0,7,100,Low
+Gym,Sunday,18,32,Cloudy,1,0,16,100,Low
+Sports Complex,Thursday,20,26,Sunny,0,0,12,250,Low
+Canteen,Thursday,12,28,Rainy,1,0,144,300,Moderate
+Canteen,Tuesday,16,21,Rainy,0,1,69,300,Low
+Gym,Wednesday,12,37,Rainy,0,0,0,100,Low
+Sports Complex,Sunday,14,40,Cloudy,1,1,19,250,Low
+Canteen,Wednesday,14,40,Rainy,0,0,97,300,Low
+Academic Block,Wednesday,12,40,Sunny,1,0,147,500,Low
+Academic Block,Wednesday,11,39,Cloudy,0,0,201,500,Moderate
+Library,Thursday,17,25,Sunny,0,0,148,200,High
+Gym,Sunday,19,25,Rainy,0,0,13,100,Low
+Library,Monday,13,29,Sunny,1,1,123,200,Moderate
+Sports Complex,Tuesday,19,19,Cloudy,1,0,123,250,Moderate
+Gym,Sunday,8,29,Sunny,0,1,40,100,Moderate
+Canteen,Sunday,19,18,Cloudy,1,0,118,300,Moderate
+Library,Monday,11,28,Sunny,0,0,48,200,Low
+Library,Sunday,21,19,Sunny,0,0,0,200,Low
+Academic Block,Wednesday,14,31,Cloudy,0,0,191,500,Moderate
+Academic Block,Wednesday,12,20,Sunny,0,0,182,500,Moderate
+Sports Complex,Saturday,8,31,Rainy,0,0,13,250,Low
+Sports Complex,Saturday,19,37,Cloudy,0,0,71,250,Low
+Sports Complex,Friday,12,31,Sunny,0,0,17,250,Low
+Academic Block,Sunday,13,38,Cloudy,0,0,106,500,Low
+Academic Block,Sunday,17,37,Cloudy,0,0,0,500,Low
+Canteen,Wednesday,22,38,Rainy,0,1,49,300,Low
+Library,Saturday,17,37,Cloudy,0,0,84,200,Moderate
+Academic Block,Saturday,19,24,Cloudy,0,0,0,500,Low
+Academic Block,Saturday,21,22,Sunny,0,0,0,500,Low
+Gym,Saturday,21,29,Sunny,0,0,0,100,Low
+Academic Block,Sunday,10,24,Sunny,0,0,145,500,Low
+Sports Complex,Friday,13,18,Sunny,0,0,0,250,Low
+Gym,Saturday,21,35,Rainy,0,0,3,100,Low
+Sports Complex,Monday,16,37,Sunny,1,0,87,250,Low
+Library,Tuesday,11,35,Sunny,1,0,73,200,Moderate
+Sports Complex,Monday,13,30,Rainy,0,1,58,250,Low
+Sports Complex,Wednesday,22,31,Sunny,0,0,19,250,Low
+Academic Block,Saturday,18,31,Sunny,0,0,5,500,Low
+Sports Complex,Friday,14,35,Rainy,0,0,0,250,Low
+Canteen,Sunday,22,30,Cloudy,0,0,0,300,Low
+Library,Monday,21,32,Cloudy,0,0,1,200,Low
+Academic Block,Saturday,9,29,Rainy,0,0,137,500,Low
+Library,Sunday,12,40,Sunny,0,0,0,200,Low
+Gym,Saturday,21,25,Sunny,0,0,0,100,Low
+Canteen,Saturday,22,34,Sunny,1,0,0,300,Low
+Library,Sunday,18,22,Sunny,1,0,111,200,Moderate
+Library,Tuesday,14,31,Cloudy,1,0,81,200,Moderate
+Canteen,Saturday,22,23,Cloudy,0,0,0,300,Low
+Sports Complex,Monday,9,29,Rainy,1,0,19,250,Low
+Sports Complex,Sunday,10,39,Sunny,1,0,0,250,Low
+Academic Block,Monday,21,40,Cloudy,0,0,22,500,Low
+Sports Complex,Tuesday,17,40,Cloudy,0,0,72,250,Low
+Library,Wednesday,17,38,Sunny,0,0,62,200,Low
+Gym,Sunday,8,21,Sunny,0,0,0,100,Low
+Sports Complex,Thursday,8,26,Cloudy,0,0,27,250,Low
+Canteen,Wednesday,22,29,Rainy,0,1,44,300,Low
+Canteen,Friday,8,20,Sunny,0,0,51,300,Low
+Academic Block,Friday,12,30,Sunny,0,0,209,500,Moderate
+Sports Complex,Tuesday,22,29,Sunny,0,1,97,250,Moderate
+Library,Thursday,16,22,Rainy,0,1,199,200,High
+Library,Monday,10,18,Sunny,0,0,42,200,Low
+Gym,Wednesday,10,40,Rainy,0,0,0,100,Low
+Academic Block,Saturday,21,24,Sunny,0,0,2,500,Low
+Sports Complex,Thursday,17,30,Cloudy,0,0,78,250,Low
+Sports Complex,Thursday,17,18,Cloudy,0,1,164,250,Moderate
+Gym,Saturday,17,38,Cloudy,0,1,56,100,Moderate
+Canteen,Sunday,18,35,Cloudy,0,0,0,300,Low
+Gym,Sunday,22,38,Rainy,0,0,0,100,Low
+Canteen,Saturday,20,29,Rainy,0,1,177,300,Moderate
+Gym,Saturday,10,24,Cloudy,0,0,0,100,Low
+Library,Monday,20,40,Cloudy,0,0,74,200,Moderate
+Sports Complex,Monday,20,39,Sunny,1,0,23,250,Low
+Academic Block,Tuesday,12,39,Cloudy,0,0,172,500,Low
+Gym,Sunday,13,21,Cloudy,0,0,0,100,Low
+Gym,Sunday,17,40,Cloudy,0,1,58,100,Moderate
+Library,Friday,19,40,Cloudy,0,0,117,200,Moderate
+Gym,Monday,18,33,Cloudy,0,0,22,100,Low
+Sports Complex,Saturday,21,34,Rainy,1,0,0,250,Low
+Sports Complex,Wednesday,17,33,Rainy,0,1,164,250,Moderate
+Academic Block,Sunday,21,37,Cloudy,0,0,0,500,Low
+Canteen,Sunday,9,33,Sunny,0,1,77,300,Low
+Canteen,Tuesday,12,23,Rainy,0,0,146,300,Moderate
+Sports Complex,Friday,9,19,Rainy,0,0,0,250,Low
+Sports Complex,Thursday,18,27,Rainy,0,0,77,250,Low
+Sports Complex,Tuesday,16,23,Cloudy,1,0,109,250,Moderate
+Canteen,Monday,18,28,Sunny,0,0,0,300,Low
+Sports Complex,Thursday,21,28,Sunny,0,0,23,250,Low
+Sports Complex,Wednesday,8,26,Rainy,0,0,0,250,Low
+Canteen,Monday,21,36,Sunny,0,1,68,300,Low
+Gym,Thursday,21,37,Rainy,0,0,0,100,Low
+Academic Block,Saturday,15,33,Cloudy,1,0,214,500,Moderate
+Gym,Wednesday,19,39,Sunny,0,0,45,100,Moderate
+Gym,Wednesday,18,33,Cloudy,0,1,100,100,High
+Library,Friday,15,21,Cloudy,0,0,23,200,Low
+Gym,Saturday,19,26,Sunny,0,0,38,100,Moderate
+Canteen,Wednesday,15,23,Rainy,0,0,15,300,Low
+Academic Block,Tuesday,20,39,Rainy,0,0,0,500,Low
+Sports Complex,Saturday,12,38,Cloudy,0,0,0,250,Low
+Academic Block,Sunday,22,32,Sunny,0,0,0,500,Low
+Library,Saturday,11,40,Sunny,0,0,4,200,Low
+Library,Wednesday,18,33,Sunny,1,0,158,200,High
+Sports Complex,Monday,11,21,Sunny,0,0,0,250,Low
+Sports Complex,Thursday,13,22,Cloudy,0,0,24,250,Low
+Academic Block,Tuesday,22,21,Cloudy,0,0,39,500,Low
+Canteen,Monday,12,33,Rainy,0,0,130,300,Moderate
+Academic Block,Thursday,8,21,Sunny,0,0,2,500,Low
+Sports Complex,Saturday,17,19,Cloudy,0,0,78,250,Low
+Gym,Monday,16,27,Sunny,0,0,0,100,Low
+Gym,Friday,18,37,Cloudy,0,0,44,100,Moderate
+Library,Saturday,10,24,Cloudy,0,0,30,200,Low
+Library,Wednesday,18,22,Sunny,0,0,133,200,Moderate
+Gym,Thursday,15,26,Rainy,0,1,75,100,High
+Academic Block,Monday,16,38,Cloudy,1,0,196,500,Moderate
+Library,Tuesday,19,38,Cloudy,0,0,83,200,Moderate
+Canteen,Monday,17,24,Rainy,0,0,10,300,Low
+Sports Complex,Tuesday,19,33,Rainy,0,0,110,250,Moderate
+Sports Complex,Thursday,15,32,Cloudy,0,0,0,250,Low
+Gym,Friday,17,35,Rainy,0,0,47,100,Moderate
+Library,Wednesday,15,39,Rainy,0,0,2,200,Low
+Gym,Tuesday,10,20,Rainy,0,0,0,100,Low
+Library,Friday,11,38,Rainy,0,0,43,200,Low
+Canteen,Sunday,20,33,Sunny,0,0,115,300,Moderate
+Sports Complex,Sunday,12,24,Cloudy,0,0,0,250,Low
+Canteen,Thursday,9,22,Cloudy,1,0,0,300,Low
+Library,Wednesday,13,34,Sunny,0,0,35,200,Low
+Canteen,Sunday,21,33,Rainy,1,0,0,300,Low
+Academic Block,Monday,17,35,Sunny,0,0,3,500,Low
+Gym,Thursday,20,27,Sunny,1,0,67,100,Moderate
+Library,Sunday,9,27,Cloudy,0,0,27,200,Low
+Library,Saturday,10,30,Sunny,0,0,23,200,Low
+Sports Complex,Saturday,8,40,Cloudy,0,0,0,250,Low
+Canteen,Friday,17,32,Rainy,0,0,0,300,Low
+Sports Complex,Wednesday,13,40,Rainy,0,0,0,250,Low
+Academic Block,Sunday,12,30,Cloudy,1,0,134,500,Low
+Library,Sunday,13,19,Rainy,1,0,69,200,Low
+Academic Block,Monday,12,31,Cloudy,0,0,192,500,Moderate
+Library,Saturday,10,22,Rainy,1,0,78,200,Moderate
+Sports Complex,Wednesday,11,27,Sunny,0,0,0,250,Low
+Academic Block,Tuesday,20,29,Rainy,1,0,0,500,Low
+Academic Block,Thursday,19,19,Sunny,0,0,0,500,Low
+Canteen,Saturday,11,30,Sunny,1,0,35,300,Low
+Library,Sunday,10,36,Rainy,0,0,0,200,Low
+Canteen,Thursday,22,22,Rainy,0,0,0,300,Low
+Canteen,Saturday,21,19,Sunny,1,0,20,300,Low
+Canteen,Friday,9,38,Cloudy,1,0,6,300,Low
+Gym,Thursday,17,18,Cloudy,1,0,93,100,High
+Gym,Sunday,9,18,Rainy,0,0,0,100,Low
+Canteen,Tuesday,22,34,Cloudy,0,0,37,300,Low
+Sports Complex,Saturday,10,26,Rainy,0,1,34,250,Low
+Academic Block,Saturday,15,25,Sunny,0,0,184,500,Moderate
+Canteen,Monday,13,30,Rainy,0,0,105,300,Moderate
+Sports Complex,Thursday,16,21,Rainy,0,0,85,250,Low
+Sports Complex,Monday,12,32,Cloudy,0,0,10,250,Low
+Sports Complex,Friday,19,40,Rainy,1,1,149,250,Moderate
+Sports Complex,Saturday,21,23,Cloudy,0,0,0,250,Low
+Library,Friday,12,20,Rainy,1,0,72,200,Moderate
+Library,Wednesday,11,30,Rainy,1,0,85,200,Moderate
+Canteen,Wednesday,12,20,Cloudy,0,0,134,300,Moderate
+Canteen,Wednesday,15,34,Cloudy,0,0,4,300,Low
+Gym,Monday,20,24,Sunny,0,0,31,100,Low
+Academic Block,Saturday,17,32,Sunny,1,0,0,500,Low
+Library,Tuesday,11,20,Sunny,0,0,45,200,Low
+Canteen,Friday,19,18,Cloudy,0,0,122,300,Moderate
+Canteen,Saturday,12,21,Cloudy,1,0,155,300,Moderate
+Academic Block,Tuesday,22,40,Sunny,0,0,4,500,Low
+Canteen,Tuesday,9,31,Rainy,0,0,25,300,Low
+Library,Wednesday,21,20,Sunny,0,0,42,200,Low
+Academic Block,Thursday,10,28,Sunny,1,0,187,500,Moderate
+Sports Complex,Thursday,11,28,Rainy,0,0,0,250,Low
+Canteen,Friday,21,35,Cloudy,1,0,9,300,Low
+Canteen,Friday,9,22,Cloudy,0,0,20,300,Low
+Sports Complex,Friday,17,35,Sunny,0,0,93,250,Moderate
+Academic Block,Monday,17,23,Rainy,0,0,14,500,Low
+Canteen,Sunday,18,22,Sunny,0,0,0,300,Low
+Academic Block,Thursday,19,38,Rainy,0,0,0,500,Low
+Academic Block,Tuesday,10,29,Rainy,0,0,190,500,Moderate
+Canteen,Saturday,8,34,Sunny,0,1,66,300,Low
+Sports Complex,Thursday,14,20,Cloudy,1,0,0,250,Low
+Sports Complex,Wednesday,15,36,Rainy,0,0,0,250,Low
+Academic Block,Monday,17,37,Sunny,0,0,26,500,Low
+Library,Thursday,12,25,Sunny,0,0,33,200,Low
+Sports Complex,Monday,21,37,Cloudy,1,1,60,250,Low
+Sports Complex,Sunday,10,21,Sunny,0,0,0,250,Low
+Academic Block,Monday,17,20,Rainy,0,0,0,500,Low
+Canteen,Wednesday,16,21,Cloudy,0,0,23,300,Low
+Academic Block,Monday,10,21,Cloudy,0,0,182,500,Moderate
+Canteen,Friday,21,39,Rainy,0,0,41,300,Low
+Library,Tuesday,15,32,Rainy,0,0,0,200,Low
+Sports Complex,Thursday,21,30,Sunny,0,0,1,250,Low
+Canteen,Friday,22,29,Sunny,1,0,37,300,Low
